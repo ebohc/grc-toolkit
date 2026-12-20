@@ -4,55 +4,53 @@ How I build, run, and report on a security compliance program. Each folder answe
 
 Company examples use a fictional business called Meridian Retail Co. unless the page says otherwise. No client or employer data appears in this repository.
 
-## If you have twenty minutes
+## Start here: ten projects
 
-1. [Executive Risk Reporting](./executive-risk-reporting): a board report with eight risk indicators, a stated risk appetite, and three decisions for leadership to make.
-2. [AI Governance Program](./ai-governance-program): an AI inventory, risk tiering, and 18 controls mapped to ISO/IEC 42001, the NIST AI RMF, and the EU AI Act.
-3. [Zero-to-Audit-Ready Runbook](./audit-readiness-runbook): eight phases for taking a company from no program to its first SOC 2 Type II or ISO 27001 audit.
-4. [GRC Team Operating Model](./grc-team-operating-model): responsibilities, a 12-month calendar, a capacity model, a career ladder, and an interview scorecard for a GRC team.
-5. [AWS Continuous Compliance case study](./aws-continuous-compliance/case-study.md): a control gap found in a live AWS account, fixed, and re-tested.
-
-## What leadership asks
-
-| Question | Where I answer it |
+| Project | Question it answers |
 |---|---|
-| Are we inside our risk appetite, and what do you need from us? | [Executive Risk Reporting](./executive-risk-reporting) |
-| If ransomware hit tonight, what comes back first, and have we proven it? | [Ransomware Resilience and Recovery](./ransomware-resilience) |
-| How is the GRC team run, and do we need more people? | [GRC Team Operating Model](./grc-team-operating-model) |
-| Which GRC platform should we buy? | [GRC Platform Selection](./grc-platform-selection) |
-| How long until we pass an audit, and in what order do we work? | [Audit Readiness Runbook](./audit-readiness-runbook) |
-| What AI are we using, and which of it could hurt us? | [AI Governance Program](./ai-governance-program) |
-| Can one control satisfy three frameworks? | [SOC 2, ISO 27001, and PCI DSS Crosswalk](./crosswalk) |
-| What happens if a critical vendor goes down for three weeks? | [Vendor Risk Framework](./vendor-risk-assessment-framework) and the [Change Healthcare analysis](./incident-response-runbook) |
+| [Executive Risk Reporting](./executive-risk-reporting) | Are we inside our risk appetite, and what does leadership need to decide? |
+| [AI Governance Program](./ai-governance-program) | What AI are we using, and which of it could hurt us? |
+| [SOX IT General Controls Program](./sox-itgc-program) | How do year-one audit gaps close before the auditor tests them? |
+| [GRC Team Operating Model](./grc-team-operating-model) | How is the GRC team run, and does it need more people? |
+| [Zero-to-Audit-Ready Runbook](./audit-readiness-runbook) | In what order do we work to pass a first SOC 2 Type II or ISO 27001 audit? |
+| [Ransomware Resilience and Recovery](./ransomware-resilience) | If ransomware hit tonight, what comes back first, and have we proven it? |
+| [Control Testing Method](./control-testing-method) | Did the control work all year, and how sure are we? |
+| [Identity and Access Governance](./identity-access-governance) | Who has access, and does it go away when they leave? |
+| [Canadian Privacy Program](./canadian-privacy-program) | Do we report this breach under PIPEDA or Quebec Law 25, and to whom? |
+| [AWS Continuous Compliance case study](./aws-continuous-compliance/case-study.md) | Can you show a real gap found, fixed, and re-tested? |
 
-## What auditors ask
+## Everything else, by area
 
-| Question | Where I answer it |
-|---|---|
-| Where is your evidence, and who owns each control? | [SOC 2 Audit Prep](./soc2-audit-prep) |
-| How did you test that control, and how sure are you? | [Control Testing Method](./control-testing-method) |
-| Who has access, and does it go away when they leave? | [Identity and Access Governance](./identity-access-governance) |
-| Why did you choose that frequency? | [PCI DSS Targeted Risk Analysis](./pci-dss-tra), with all nine frequency-based TRAs worked through |
-| Why should I accept a control you designed yourself? | [PCI DSS Customized Approach Playbook](./pci-customized-approach) |
-| Can you show the control ran all year? | [AWS SOC 2 Evidence Collection](./aws-soc2-evidence-collection) |
-| Do we report this breach, and to whom? | [Canadian Privacy Program](./canadian-privacy-program), under PIPEDA and Quebec Law 25 |
-| Which policy covers this requirement? | [Policy Library and Mapping](./security-policies-main), based on CIS and MS-ISAC templates |
+**Leadership and planning**
+- [Security Budget and Business Case](./security-budget-business-case): run and change budget, a business case with its weak point stated, and requests ranked by loss removed
+- [GRC Platform Selection](./grc-platform-selection): knockouts, a locked scorecard, a scripted demo, and three-year cost
+- [Security Due Diligence for Acquisitions](./acquisition-security-due-diligence): pre-signing questions, a target risk score, and a day 1 to 100 plan
 
-## What engineering and security teams ask
+**Audit and assurance**
+- [SOC 2 Audit Prep](./soc2-audit-prep): evidence tracker, control testing log, and readiness dashboard
+- [AWS SOC 2 Evidence Collection](./aws-soc2-evidence-collection): CloudTrail and Config evidence mapped to SOC 2 criteria
+- [PCI DSS Targeted Risk Analysis](./pci-dss-tra): all nine frequency-based TRAs worked through
+- [PCI DSS Customized Approach Playbook](./pci-customized-approach): when to use it and how to get a QSA to accept it
+- [SOC 2, ISO 27001, and PCI DSS Crosswalk](./crosswalk): where one control covers three frameworks, and where it does not
+- [Policy Library and Mapping](./security-policies-main): 28 policies based on CIS and MS-ISAC templates, mapped to six frameworks
 
-| Question | Where I answer it |
-|---|---|
-| Which findings do we fix first, and by when? | [Vulnerability Management Program](./vulnerability-management-program) |
-| How do we stop sensitive data leaving without blocking normal work? | [Data Classification and Loss Prevention](./data-classification-dlp) |
-| The scan came back clean. Are we safe? | [Scan Coverage Reference](./vulnerability-scan-coverage) |
-| Who outside the company can reach our data? | [IAM Access Analyzer](./iam-access-analyzer), with a live case study |
-| How do we catch drift between audits? | [AWS Continuous Compliance](./aws-continuous-compliance), with Terraform |
-| Where do security checks belong in the pipeline? | [SDLC Risk Governance](./sdlc-risk-governance), with runnable scan scripts |
-| What do we do in the first hour of an incident? | [Incident Response Runbook](./incident-response-runbook) and [Plan Templates](./incident-response-plan-main) |
+**Risk, privacy, and third parties**
+- [Vendor Risk Framework](./vendor-risk-assessment-framework): weighted scoring and review cycles set by risk
+- [Data Classification and Loss Prevention](./data-classification-dlp): four levels, channel rules, and a tuning gate before blocking
 
-## Regulatory references
+**Resilience and response**
+- [Incident Response Runbook](./incident-response-runbook): the Change Healthcare breach worked through hour by hour
+- [Incident Response Plan Templates](./incident-response-plan-main): severity matrix, responsibility chart, and a tabletop exercise
 
-- [EU Regulatory Template](./eu-regulatory-compliance-template): DORA, NIS2, EU AI Act, and CSRD, with analyst and auditor views
+**Cloud and engineering**
+- [AWS Continuous Compliance](./aws-continuous-compliance): Config and GuardDuty routed to one channel, with Terraform
+- [IAM Access Analyzer](./iam-access-analyzer): finding unintended outside access, with a live case study
+- [SDLC Risk Governance](./sdlc-risk-governance): security gates at each stage, with runnable scan scripts
+- [Vulnerability Management Program](./vulnerability-management-program): register, deadlines by severity, and a remediation decision tree
+- [Scan Coverage Reference](./vulnerability-scan-coverage): what each scan type can and cannot see
+
+**Regulatory references**
+- [EU Regulatory Template](./eu-regulatory-compliance-template): DORA, NIS2, EU AI Act, and CSRD
 - [CPCSC Template](./cpcsc-compliance-template): Canada's defence supplier certification, compared with US CMMC
 - [Security Frameworks Master Template](./security-frameworks-master-template): nine frameworks side by side
 
