@@ -30,6 +30,8 @@ Company examples use a fictional business called Meridian Retail Co. unless the 
 | Question | Where I answer it |
 |---|---|
 | Where is your evidence, and who owns each control? | [SOC 2 Audit Prep](./soc2-audit-prep) |
+| How did you test that control, and how sure are you? | [Control Testing Method](./control-testing-method) |
+| Who has access, and does it go away when they leave? | [Identity and Access Governance](./identity-access-governance) |
 | Why did you choose that frequency? | [PCI DSS Targeted Risk Analysis](./pci-dss-tra), with all nine frequency-based TRAs worked through |
 | Why should I accept a control you designed yourself? | [PCI DSS Customized Approach Playbook](./pci-customized-approach) |
 | Can you show the control ran all year? | [AWS SOC 2 Evidence Collection](./aws-soc2-evidence-collection) |
@@ -41,6 +43,7 @@ Company examples use a fictional business called Meridian Retail Co. unless the 
 | Question | Where I answer it |
 |---|---|
 | Which findings do we fix first, and by when? | [Vulnerability Management Program](./vulnerability-management-program) |
+| How do we stop sensitive data leaving without blocking normal work? | [Data Classification and Loss Prevention](./data-classification-dlp) |
 | The scan came back clean. Are we safe? | [Scan Coverage Reference](./vulnerability-scan-coverage) |
 | Who outside the company can reach our data? | [IAM Access Analyzer](./iam-access-analyzer), with a live case study |
 | How do we catch drift between audits? | [AWS Continuous Compliance](./aws-continuous-compliance), with Terraform |
