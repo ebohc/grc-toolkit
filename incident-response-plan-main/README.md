@@ -69,4 +69,4 @@ requirements and risk appetite before operational use.
 Built by a GRC practitioner for GRC practitioners.
 Fork it, adapt it, use it.
 
-📫 ebohc@protonmail.com
+📫 victor@eboh.ca

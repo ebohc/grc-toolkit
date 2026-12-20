@@ -94,4 +94,4 @@ scope before operational use. Regulations change, so check for updates.
 Built by a GRC practitioner with hands-on experience across security 
 frameworks, audit preparation, and regulatory compliance programs.
 
-📫 ebohc@protonmail.com
+📫 victor@eboh.ca

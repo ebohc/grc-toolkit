@@ -85,4 +85,4 @@ Examples are based on a demo AWS environment and adapted for educational use.
 Built by a GRC practitioner who has led SOC 2 Type II audits
 to clean opinions on AWS infrastructure.
 
-📫 ebohc@protonmail.com
+📫 victor@eboh.ca

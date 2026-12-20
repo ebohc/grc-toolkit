@@ -95,4 +95,4 @@ organization's specific scope before operational use.
 Built by a GRC practitioner with hands-on experience across 
 SOC 2, ISO 27001, PCI DSS, and vulnerability management programs.
 
-📫 ebohc@protonmail.com
+📫 victor@eboh.ca

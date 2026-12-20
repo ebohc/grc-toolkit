@@ -73,4 +73,4 @@ scope, system boundaries, and auditor requirements before operational use.
 Built by a GRC practitioner who has led SOC 2 Type II audits to clean opinions.
 Fork it, adapt it, use it.
 
-📫 ebohc@protonmail.com
+📫 victor@eboh.ca
