@@ -4,11 +4,12 @@ How I build, run, and report on a security compliance program. Each folder answe
 
 Company examples use a fictional business called Meridian Retail Co. unless the page says otherwise. No client or employer data appears in this repository.
 
-## If you have ten minutes
+## If you have fifteen minutes
 
 1. [Executive Risk Reporting](./executive-risk-reporting): a board report with eight risk indicators, a stated risk appetite, and three decisions for leadership to make.
-2. [Zero-to-Audit-Ready Runbook](./audit-readiness-runbook): eight phases for taking a company from no program to its first SOC 2 Type II or ISO 27001 audit.
-3. [AWS Continuous Compliance case study](./aws-continuous-compliance/case-study.md): a control gap found in a live AWS account, fixed, and re-tested.
+2. [AI Governance Program](./ai-governance-program): an AI inventory, risk tiering, and 18 controls mapped to ISO/IEC 42001, the NIST AI RMF, and the EU AI Act.
+3. [Zero-to-Audit-Ready Runbook](./audit-readiness-runbook): eight phases for taking a company from no program to its first SOC 2 Type II or ISO 27001 audit.
+4. [AWS Continuous Compliance case study](./aws-continuous-compliance/case-study.md): a control gap found in a live AWS account, fixed, and re-tested.
 
 ## What leadership asks
 
@@ -16,6 +17,7 @@ Company examples use a fictional business called Meridian Retail Co. unless the 
 |---|---|
 | Are we inside our risk appetite, and what do you need from us? | [Executive Risk Reporting](./executive-risk-reporting) |
 | How long until we pass an audit, and in what order do we work? | [Audit Readiness Runbook](./audit-readiness-runbook) |
+| What AI are we using, and which of it could hurt us? | [AI Governance Program](./ai-governance-program) |
 | Can one control satisfy three frameworks? | [SOC 2, ISO 27001, and PCI DSS Crosswalk](./crosswalk) |
 | What happens if a critical vendor goes down for three weeks? | [Vendor Risk Framework](./vendor-risk-assessment-framework) and the [Change Healthcare analysis](./incident-response-runbook) |
 
