@@ -1,6 +1,6 @@
 # PCI DSS v4.0.1 Customized Approach Playbook
 
-**Author:** Victor Eboh, GRC Lead, Information Security & Compliance
+**Author:** Victor Eboh, Team Lead, Security Analyst (GRC)
 
 **Purpose:** A complete, usable methodology for implementing and documenting the PCI DSS v4.0.1 Customized Approach: when it applies, how to build the required Controls Matrix and Targeted Risk Analysis, how to co-design a testing procedure a QSA will actually accept, and a fully worked example from scoping through documentation. Most PCI programs never touch this path. This is written for the ones that need to.
 
@@ -15,7 +15,7 @@
 3. [Eligibility Gate](#3-eligibility-gate)
 4. [The Required Documentation Package](#4-the-required-documentation-package)
 5. [Methodology: Eight Steps](#5-methodology-eight-steps)
-6. [Worked Example: Passwordless Authentication in Place of Req. 8.3.6 to 8.3.9](#6-worked-example-passwordless-authentication-in-place-of-req-836-to-839)
+6. [Worked Example: Just-in-Time Access in Place of Req. 7.2.4](#6-worked-example-just-in-time-access-in-place-of-req-724)
 7. [Blank Controls Matrix Template](#7-blank-controls-matrix-template)
 8. [Blank Targeted Risk Analysis Template (Customized Approach)](#8-blank-targeted-risk-analysis-template-customized-approach)
 9. [Why QSAs Reject Customized Controls](#9-why-qsas-reject-customized-controls)
@@ -99,44 +99,48 @@ None of these are optional extras. A Customized Approach implementation missing 
 
 ---
 
-## 6. Worked Example: Passwordless Authentication in Place of Req. 8.3.6 to 8.3.9
+## 6. Worked Example: Just-in-Time Access in Place of Req. 7.2.4
 
-This is the most commonly cited real-world Customized Approach scenario in the industry: replacing PCI's prescriptive password requirements (minimum length, complexity, history, and account lockout rules under Req. 8.3.6 through 8.3.9) with a modern authentication approach aligned to NIST SP 800-63B, such as FIDO2 or platform passkeys, that does not rely on traditional password complexity rules at all.
+Req. 7.2.4 asks for a review of all user accounts and their access at least once every six months. That review exists because standing access goes stale. Some organizations have removed most standing access, which changes the problem the review was written to solve.
 
-**Scenario:** Meridian Retail Co. wants to move CDE administrative access from traditional password authentication to FIDO2 hardware security keys for all personnel with access to systems storing cardholder data. Under the Defined Approach, this would fail Req. 8.3.6's complexity rules outright, since there is no traditional password to measure. The Customized Approach is the correct path because this is a deliberate security improvement, not a constraint-driven workaround.
+**Scenario:** Meridian Retail Co. has moved all user access to its cardholder data environment (CDE) to just-in-time grants. Nobody holds CDE access by default. An engineer requests a role, the system owner approves or denies it, and the grant expires after eight hours. A six-month review of this population would list accounts with no access. Management wants to verify each assignment when it is made, which is more often than the Defined Approach asks for. That makes this a deliberate design choice, so the Customized Approach fits.
+
+**Why this example and not passwordless login.** Replacing passwords with FIDO2 keys is often cited as a Customized Approach case. The PCI DSS password rules in 8.3.6 and 8.3.7 apply where passwords are used, so removing passwords usually raises an applicability question first. Version 4.0.1 also added a note to 8.4.2 covering accounts that use only phishing-resistant authentication. Ask your QSA whether the requirement applies before you build a customized control for it.
 
 ### Controls Matrix (Appendix E1 structure)
 
 | Field | Entry |
 |---|---|
-| **Requirement** | 8.3.6 to 8.3.9 (password complexity, length, history, and lockout for CDE administrative access) |
-| **Customized Approach Objective** | Authentication credentials for administrative access to system components are resistant to guessing, brute-force, and credential replay attacks |
-| **Customized Control Description** | Administrative access to all CDE system components requires FIDO2 hardware security key authentication. Password-based authentication is disabled entirely for these accounts at the identity provider level. Each key is bound to a single named individual and registered through an in-person or verified remote identity check before issuance. |
-| **How the Control Meets the Objective** | FIDO2 authentication is cryptographically resistant to brute-force and credential replay by design, since no shared secret is transmitted or stored that could be guessed, intercepted, or reused. This provides materially stronger resistance to the threats Req. 8.3.6 through 8.3.9 exist to address than password complexity rules do, which remain vulnerable to credential stuffing, phishing, and reuse across systems regardless of complexity. |
+| **Requirement** | 7.2.4 (periodic review of user accounts and related access privileges) |
+| **Customized Approach Objective** | Copy the published objective word for word from the current standard. In short, it expects management to verify on a recurring basis that privilege assignments are correct, and to fix the ones that are not |
+| **Customized Control Description** | All user access to CDE system components is granted through a privileged access tool. Each grant names one person, one role, one business reason, and one approver. Grants expire automatically after eight hours. The requester cannot approve their own request |
+| **How the Control Meets the Objective** | Management verifies every privilege assignment at the moment it is made, and incorrect assignments are denied or revoked within the same day. No assignment can sit unreviewed for longer than eight hours |
 | **Control Owner** | Identity and Access Management lead |
-| **Systems in Scope** | Identity provider, CDE administrative jump hosts, ServiceNow GRC admin console, AWS IAM privileged roles |
-| **Monitoring and Maintenance** | Quarterly access review confirms every active administrative account is bound to a registered FIDO2 key with no password fallback enabled; key issuance and revocation logged and reviewed monthly |
+| **Systems in Scope** | Identity provider, privileged access tool, CDE administrative jump hosts, AWS IAM roles that reach the CDE |
+| **Monitoring and Maintenance** | A daily job compares live CDE entitlements with approved grants and raises a ticket for any mismatch. A monthly sample of 25 approvals checks that the business reason was real. Break-glass accounts are reviewed after every use |
 
 ### Targeted Risk Analysis (Appendix E2 structure, per Req. 12.3.2)
 
-**(a) Requirement and assets in scope.** Req. 8.3.6 through 8.3.9, covering authentication for administrative access to CDE system components at Meridian Retail Co.
+**(a) Requirement and assets in scope.** Req. 7.2.4, covering user access to CDE system components at Meridian Retail Co.
 
-**(b) Description of the customized control.** FIDO2 hardware key authentication replacing password-based authentication entirely for administrative CDE access, detailed in the Controls Matrix above.
+**(b) Description of the customized control.** Time-limited, individually approved access with automatic expiry, detailed in the Controls Matrix above.
 
-**(c) Threats and vulnerabilities the Defined Requirement addresses.** Password guessing, credential stuffing using previously breached passwords, brute-force login attempts, and credential reuse across systems.
+**(c) Threats the Defined Requirement addresses.** Privilege creep after role changes, accounts left active after someone leaves, and standing access that an attacker can reuse after stealing a credential.
 
-**(d) Analysis of whether the customized control addresses those threats at least as effectively.** Password complexity and history rules reduce but do not eliminate these threats, since human-generated passwords remain guessable, reusable, and phishable even when compliant with complexity rules. FIDO2 authentication removes the underlying attack surface these threats depend on: there is no shared secret to guess, no password to reuse across systems, and no credential that can be usefully phished, since the cryptographic key never leaves the hardware device and is bound to the specific origin it was registered against. This represents materially stronger, not merely equivalent, protection against the threats the Defined Requirement addresses.
+**(d) Does the customized control address those threats at least as effectively?** Under the Defined Approach, a wrong assignment can survive for up to six months. Here the longest exposure is eight hours. A person who changes roles or leaves has no CDE access to clean up. A stolen credential gives an attacker the ability to request access, and a second person still has to approve.
 
-**(e) Residual risk.** Physical loss of a hardware key is the primary residual risk, mitigated by immediate revocation upon loss report and a documented re-issuance process requiring identity re-verification before a replacement key is bound to an account.
+**(e) Residual risk.** Approvers can rubber-stamp requests. The monthly sample tests for that, and an approver with more than two failed samples in a quarter loses approval rights. Break-glass accounts keep standing access by design, so they stay under the Defined Approach review every six months.
 
-**(f) Executive review and approval.** Reviewed and approved by [Risk Owner], [Date], prior to QSA engagement.
+**(f) Executive review and approval.** Reviewed and approved by [Executive Risk Owner], [Date], prior to QSA validation.
 
-### Testing Procedure (co-designed with QSA)
+### Testing Procedure (agreed with the QSA)
 
-1. For a sample of administrative accounts with CDE access, confirm password-based authentication is disabled at the identity provider level with no fallback mechanism enabled.
-2. Confirm each sampled account is bound to a registered FIDO2 key tied to a single named individual, with registration records showing identity verification at issuance.
-3. Attempt authentication using a password or a credential other than the registered key, and confirm access is denied with no fallback path.
-4. Review the most recent quarterly access review and monthly key issuance and revocation logs for completeness and evidence of follow-up on any discrepancies.
+1. Export live entitlements for every in-scope system. Confirm no user holds CDE access outside an approved, unexpired grant, apart from listed break-glass accounts.
+2. For a sample of grants, confirm the approver was the system owner, differed from the requester, and recorded a decision before access began.
+3. Confirm access stopped at expiry for the same sample by matching expiry times to session logs.
+4. Attempt a self-approval in front of the assessor and confirm the tool blocks it.
+5. Review the daily mismatch tickets for the period, with evidence that each was resolved.
+6. Review the monthly approval samples and the action taken on failures.
 
 ---
 
@@ -146,10 +150,10 @@ Copy this structure for each requirement handled through the Customized Approach
 
 | Field | Entry | Notes |
 |---|---|---|
-| **Requirement** | | The specific PCI DSS requirement number, not a range unless the objective genuinely spans several sub-requirements the way 8.3.6 to 8.3.9 does in the worked example above |
+| **Requirement** | | The specific PCI DSS requirement number, not a range, since each requirement carries its own objective |
 | **Customized Approach Objective** | | Copy this verbatim from the current version of the standard. Do not paraphrase it, since the QSA will check your control against the exact published wording |
 | **Customized Control Description** | | What the control actually is and how it operates day to day, written so someone with no PCI background could still understand the mechanism |
-| **How the Control Meets the Objective** | | This is the argument, not just a restatement. Explain the causal link between the control and the objective, the way the FIDO2 example above ties key-based auth to resistance against credential replay |
+| **How the Control Meets the Objective** | | This is the argument, not just a restatement. Explain the causal link between the control and the objective, the way the example above ties eight-hour expiry to the risk of stale access |
 | **Control Owner** | | A named role, not a team name. The QSA will ask who to interview |
 | **Systems in Scope** | | Every system the control actually touches, not just the primary one |
 | **Monitoring and Maintenance** | | How you will know a year from now that this control is still working, not just that it was working on the day of the audit |
@@ -167,7 +171,7 @@ This is a separate document from the Controls Matrix above, required under Req. 
 *Can usually be copied from the Controls Matrix above, kept consistent across both documents.*
 
 **(c) Threats and vulnerabilities the Defined Requirement addresses:**
-*Name the actual attack patterns, not a generic "unauthorized access" statement. The worked example names credential stuffing, brute force, and reuse specifically because that's what a QSA expects to see.*
+*Name the actual attack patterns, not a generic "unauthorized access" statement. The worked example names privilege creep, leaver accounts, and reuse of stolen credentials because a QSA will test against specifics.*
 
 **(d) Analysis of whether the customized control addresses those threats at least as effectively:**
 *This is the section that gets rejected most often. State the mechanism, not just the conclusion. "Equally effective" without an explanation of why is not an analysis.*
@@ -198,4 +202,4 @@ Re-confirm eligibility and re-validate every Customized Approach implementation 
 
 *Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit). Built to work alongside the [PCI DSS v4.0.1 TRA template](../pci-dss-tra) and the [SOC 2 / ISO 27001 / PCI DSS crosswalk](../crosswalk) elsewhere in this repo.*
 
-Victor Eboh, GRC Lead | [LinkedIn](https://www.linkedin.com/in/evictorc/)
+Victor Eboh, Team Lead, Security Analyst (GRC) | [GitHub](https://github.com/ebohc)

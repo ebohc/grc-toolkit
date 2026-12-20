@@ -1,6 +1,6 @@
 # What the Change Healthcare Breach Actually Teaches About Incident Response
 
-I keep seeing incident response treated like a SOC-only problem in GRC circles, and I think that's a mistake. When something actually breaks, GRC ends up in the middle of it: notification deadlines, board updates, contract obligations, evidence for auditors later. So I wanted to break down a real incident using the standard IR framework, NIST SP 800-61, and see what it actually looks like phase by phase. Not the clean textbook version. The real, messy one.
+I keep seeing incident response treated like a SOC-only problem in GRC circles, and I think that's a mistake. When something actually breaks, GRC ends up in the middle of it: notification deadlines, board updates, contract obligations, evidence for auditors later. So I wanted to break down a real incident using the four-phase structure from NIST SP 800-61 Rev. 2, and see what it actually looks like phase by phase. Not the clean textbook version. The real, messy one.
 
 I used the Change Healthcare ransomware attack from February 2024 because it's about as well-documented as a breach gets. There was Congressional testimony, an HHS investigation, and a ton of reporting from outlets like Reuters and WIRED. You don't have to guess at what happened.
 
@@ -18,7 +18,8 @@ Here's the timeline:
 - **March 3**: They pay roughly $22 million in ransom.
 - **April**: A different group starts trying to sell the same stolen data. So the ransom didn't actually make the problem go away.
 - **May 1**: CEO Andrew Witty testifies to Congress and confirms the root cause on record: one compromised account, no MFA.
-- **January 2025**: Final number comes out. About 190 million people affected. Largest healthcare breach in US history.
+- **January 2025**: The estimate jumps to about 190 million people.
+- **July 31, 2025**: The company reports the final number to HHS: about 192.7 million. Largest healthcare breach in US history.
 
 That root cause is the part that sticks with me. One account. No MFA. That's it. Everything downstream of that (the ransom, the lawsuits, the testimony) traces back to a control gap that probably looked minor on somebody's risk register.
 
@@ -46,7 +47,7 @@ The lesson for me here is that containment decisions have consequences way outsi
 
 ### Post-Incident
 
-This is where it gets long and heavy. Notifications ran into 2025. The final number, 190 million, was almost double their earlier estimate, which is a good reminder that early breach scope numbers are usually wrong and should be communicated that way. HHS opened an investigation. State AGs got involved. Lawsuits got consolidated into one big case. And Congress got a public, on-record account of exactly what went wrong.
+This is where it gets long and heavy. Notifications ran into 2025. The final number, 192.7 million, was almost double their earlier estimate of 100 million, which is a good reminder that early breach scope numbers are usually wrong and should be communicated that way. HHS opened an investigation. State AGs got involved. Lawsuits got consolidated into one big case. And Congress got a public, on-record account of exactly what went wrong.
 
 Most orgs will never see that level of scrutiny, but any regulated org should plan like they might. Post-incident isn't a wrap-up step you tack on at the end. It's its own phase, with its own timeline that can run months, and its own set of people involved: regulators, lawyers, the board, and every person whose data got exposed.
 
@@ -72,6 +73,6 @@ Use it to study how a real incident maps to the framework, or just steal the str
 
 ---
 
-Template and full workbook, plus the companion piece walking through how I'd have run the response hour by hour, are in this same folder: [github.com/ebohc/grc-toolkit/tree/main/incident-response-runbook](https://github.com/ebohc/grc-toolkit/tree/main/incident-response-runbook). More of my GRC work at [github.com/ebohc/grc-toolkit](https://github.com/ebohc/grc-toolkit). Feel free to connect on [LinkedIn](https://www.linkedin.com/in/evictorc/) too.
+Template and full workbook, plus the companion piece walking through how I'd have run the response hour by hour, are in this same folder: [github.com/ebohc/grc-toolkit/tree/main/incident-response-runbook](https://github.com/ebohc/grc-toolkit/tree/main/incident-response-runbook). More of my GRC work at [github.com/ebohc/grc-toolkit](https://github.com/ebohc/grc-toolkit).
 
 **Sources:** Congressional testimony of Andrew Witty (Senate Finance Committee, May 1, 2024); HHS Office for Civil Rights; reporting from Reuters, WIRED, and TechCrunch; legal analysis from Nixon Peabody LLP; American Hospital Association briefings.

@@ -128,6 +128,8 @@ The test bucket was deleted entirely once the exercise was done,
 "Successfully deleted bucket," leaving no unused resource behind and no
 trace of the deliberate test in the account going forward.
 
+The remaining bucket names are redacted because they contain the account ID.
+
 ## What this actually demonstrates
 
 Two things worth pulling out. First, the same find, explain, fix,
@@ -145,4 +147,4 @@ try.
 
 *Part of the [IAM Access Analyzer](README.md) reference, in the [GRC Toolkit](https://github.com/ebohc/grc-toolkit).*
 
-Victor Eboh, GRC Lead | [LinkedIn](https://www.linkedin.com/in/evictorc/)
+Victor Eboh, Team Lead, Security Analyst (GRC) | [GitHub](https://github.com/ebohc)

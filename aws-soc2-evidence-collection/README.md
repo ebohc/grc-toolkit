@@ -13,8 +13,9 @@ every audit. If your infrastructure runs on AWS, two native services
 eliminate most of that work: CloudTrail and AWS Config.
 
 This guide walks through exactly how to set them up, what to look
-for, and how to export evidence for your auditor, with real AWS
-console screenshots.
+for, and how to export evidence for your auditor. For a worked example
+with console screenshots, see the
+[continuous compliance case study](../aws-continuous-compliance/case-study.md).
 
 ---
 
@@ -31,13 +32,13 @@ console screenshots.
 
 | AWS Config Rule | What it checks | SOC 2 control |
 |----------------|---------------|---------------|
-| `mfa-enabled-for-iam-console-access` | MFA on all IAM users | CC6.2 |
-| `root-account-mfa-enabled` | MFA on root account | CC6.2 |
-| `cloudtrail-enabled` | CloudTrail active in all regions | CC7.1 |
-| `s3-bucket-public-read-prohibited` | No public S3 buckets | CC6.6 |
-| `encrypted-volumes` | EBS volumes encrypted at rest | CC6.6 |
+| `mfa-enabled-for-iam-console-access` | MFA on all IAM users | CC6.1 |
+| `root-account-mfa-enabled` | MFA on root account | CC6.1 |
+| `cloudtrail-enabled` | CloudTrail active in all regions | CC7.2 |
+| `s3-bucket-public-read-prohibited` | No public S3 buckets | CC6.1, CC6.6 |
+| `encrypted-volumes` | EBS volumes encrypted at rest | CC6.1 |
 | `iam-password-policy` | Password complexity enforced | CC6.1 |
-| `vpc-flow-logs-enabled` | VPC flow logs active | CC7.1 |
+| `vpc-flow-logs-enabled` | VPC flow logs active | CC7.2 |
 | `access-keys-rotated` | IAM keys rotated within 90 days | CC6.1 |
 
 ---
@@ -46,11 +47,11 @@ console screenshots.
 
 | Event name | What it shows | SOC 2 control |
 |-----------|--------------|---------------|
-| `ConsoleLogin` | Who logged in and whether MFA was used | CC6.2 |
-| `CreateUser` / `DeleteUser` | IAM user lifecycle | CC6.1 |
+| `ConsoleLogin` | Who logged in and whether MFA was used | CC6.1 |
+| `CreateUser` / `DeleteUser` | IAM user lifecycle | CC6.2 |
 | `AttachUserPolicy` | Permission changes | CC6.3 |
-| `PutBucketPolicy` | S3 access changes | CC6.6 |
-| `StopLogging` | CloudTrail tampering attempts | CC7.1 |
+| `PutBucketPolicy` | S3 access changes | CC6.1, CC6.3 |
+| `StopLogging` | CloudTrail tampering attempts | CC7.2 |
 
 ---
 
@@ -73,17 +74,9 @@ testing log, PBC tracker, and audit checklist.
 
 ---
 
-## Read the full guide
-
-Full article with real AWS console screenshots published on Medium.
-
----
-
 ## Disclaimer
 
-Screenshots and examples are based on a demo AWS environment.
-All account IDs and IP addresses have been removed.
-Adapted for educational use.
+Examples are based on a demo AWS environment and adapted for educational use.
 
 ---
 

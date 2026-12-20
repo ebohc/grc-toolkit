@@ -1,4 +1,4 @@
-> Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit) — a broader collection of GRC artifacts.
+> Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit), a broader collection of GRC artifacts.
 >
 >
 > # CPCSC Compliance Template
@@ -19,11 +19,11 @@ Three certification levels:
 
 | Level | Who | Requirement | Assessment |
 |---|---|---|---|
-| **Level 1** | Suppliers handling Federal Contractual Information (FCI) | ~13 basic controls across 6 ITSP.10.171 families | Annual self-assessment via Canada Buys |
-| **Level 2** | Suppliers handling Controlled Information / Protected B | 97 controls across 17 ITSP.10.171 families | Third-party assessment by SCC-accredited Certification Body |
+| **Level 1** | Suppliers handling Federal Contractual Information (FCI) | 13 controls from ITSP.10.171 | Annual self-assessment via Canada Buys |
+| **Level 2** | Suppliers handling Controlled Information / Protected B | 98 controls across 17 ITSP.10.171 families | Third-party assessment by SCC-accredited Certification Body |
 | **Level 3** | Highest-sensitivity contracts (e.g. NORAD Modernisation) | Enhanced controls beyond Level 2 | Assessment by Department of National Defence |
 
-**Level 1 is mandatory for National Defence contracts from Spring 2026.** Level 2 becomes mandatory for Controlled Information contracts in 2027.
+**Level 1 opened to suppliers on April 1, 2026 and started appearing in select defence contracts in summer 2026.** Level 2 is due in select contracts from spring 2027. The level you need is stated in each RFP.
 
 ---
 
@@ -57,7 +57,7 @@ The workbook has six tabs. Each one is designed to be usable as a standalone art
 ## How to use it
 
 **If you're an analyst implementing CPCSC:**
-Work left-to-right on the ITSP.10.171 Controls tab. The *Analyst - What to implement* and *Analyst - Evidence to maintain* columns tell you what to build and what to keep. Drop the Level 1 Checklist in front of your team as-is for the Spring 2026 self-assessment. Use the Gap Assessment tab to track current state and close findings in order of priority.
+Work left-to-right on the ITSP.10.171 Controls tab. The *Analyst - What to implement* and *Analyst - Evidence to maintain* columns tell you what to build and what to keep. Drop the Level 1 Checklist in front of your team as-is for your annual self-assessment. Use the Gap Assessment tab to track current state and close findings in order of priority.
 
 **If you're an auditor or internal audit lead:**
 The *Assessor - Evidence requested* and *Assessor - What a PASS looks like* columns on the ITSP.10.171 Controls tab are your request list and your evaluation criteria. The *Common failures* column is what to watch for during walkthroughs.
@@ -69,14 +69,13 @@ Start with the Overview tab. Use CPCSC vs CMMC to scope cross-border impact. Use
 
 ## About the author
 
-Built by **Victor Eboh** - Senior GRC & Information Security Lead. Seven years building security programmes that hold up under audit: SOC 2 Type II and ISO 27001 from zero to clean opinion, PCI-DSS across Requirements 1–12 and A1–A3, NIST CSF 2.0, and a TPRM programme covering 200+ vendors.
+Built by **Victor Eboh** - Team Lead, Security Analyst (GRC). Seven years building security programmes that hold up under audit: SOC 2 Type II and ISO 27001 from zero to clean opinion, PCI-DSS across Requirements 1–12 and A1–A3, NIST CSF 2.0, and a TPRM programme covering 200+ vendors.
 
-**Certifications:** CRISC · CompTIA CySA+ · ISO 27001 Lead Implementer · ISC2 CC
+**Certifications:** CISM · CRISC · CompTIA CySA+ · ISO 27001 Lead Implementer
 
 - GitHub: [github.com/ebohc](https://github.com/ebohc)
-- Medium: [medium.com/@ebohc](https://medium.com/@ebohc)
 
-Open to collaborations - especially with Canadian defence suppliers working toward Level 1 this spring or Level 2 in 2027.
+Open to collaborations - especially with Canadian defence suppliers working toward Level 1 or Level 2.
 
 ---
 
@@ -90,4 +89,4 @@ Free to download, fork, adapt, and share. Attribution appreciated but not requir
 
 ---
 
-*v1.1 · Refined April 2026*
+*v1.2, updated December 2026*

@@ -159,4 +159,4 @@ six places where real risk actually shows up.
 Template, demo app, and full control matrix:
 [github.com/ebohc/grc-toolkit](https://github.com/ebohc/grc-toolkit)
 
-Victor Eboh, GRC Lead | [LinkedIn](https://www.linkedin.com/in/evictorc/)
+Victor Eboh, Team Lead, Security Analyst (GRC) | [GitHub](https://github.com/ebohc)

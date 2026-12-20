@@ -79,7 +79,7 @@ force an immediate re-scan through the console or the
 | External access finding, IAM role | A role can be assumed by a principal outside the zone of trust | PR.AA | Req. 7, Req. 8 |
 | External access finding, KMS key | A key policy grants use or management permissions to an external principal | PR.AA, PR.DS | Req. 3.5, Req. 7 |
 | Unused IAM role | A role has had no access activity within the configured usage window | PR.AA | Req. 7.2, Req. 8.6 |
-| Unused access key or password | Credentials belonging to a user haven't been used to access the account within the window | PR.AA | Req. 8.6 |
+| Unused access key or password | Credentials belonging to a user haven't been used to access the account within the window | PR.AA | Req. 8.2.6 |
 | Unused permissions | Specific service or action-level permissions on an otherwise active role or user show no usage | PR.AA | Req. 7.2 |
 
 ## 5. Common Mistakes
@@ -119,4 +119,4 @@ from now, not just assumed to be.
 
 *Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit).*
 
-Victor Eboh, GRC Lead | [LinkedIn](https://www.linkedin.com/in/evictorc/)
+Victor Eboh, Team Lead, Security Analyst (GRC) | [GitHub](https://github.com/ebohc)
