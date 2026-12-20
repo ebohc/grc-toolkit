@@ -64,6 +64,6 @@ My own work here is under the [MIT License](./LICENSE). The policy templates kee
 
 ---
 
-Victor Eboh, Security Compliance Manager (GRC) | CISM, CRISC, CySA+, ISO 27001 Lead Implementer
+Victor Eboh, Team Lead, Security Analyst (GRC) | CISM, CRISC, CySA+, ISO 27001 Lead Implementer
 
-[LinkedIn](https://www.linkedin.com/in/evictorc/) | [Medium](https://medium.com/@ebohc)
+[GitHub](https://github.com/ebohc) | ebohc@protonmail.com

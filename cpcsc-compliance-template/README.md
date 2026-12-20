@@ -69,12 +69,11 @@ Start with the Overview tab. Use CPCSC vs CMMC to scope cross-border impact. Use
 
 ## About the author
 
-Built by **Victor Eboh** - Security Compliance Manager (GRC). Seven years building security programmes that hold up under audit: SOC 2 Type II and ISO 27001 from zero to clean opinion, PCI-DSS across Requirements 1–12 and A1–A3, NIST CSF 2.0, and a TPRM programme covering 200+ vendors.
+Built by **Victor Eboh** - Team Lead, Security Analyst (GRC). Seven years building security programmes that hold up under audit: SOC 2 Type II and ISO 27001 from zero to clean opinion, PCI-DSS across Requirements 1–12 and A1–A3, NIST CSF 2.0, and a TPRM programme covering 200+ vendors.
 
 **Certifications:** CISM · CRISC · CompTIA CySA+ · ISO 27001 Lead Implementer
 
 - GitHub: [github.com/ebohc](https://github.com/ebohc)
-- Medium: [medium.com/@ebohc](https://medium.com/@ebohc)
 
 Open to collaborations - especially with Canadian defence suppliers working toward Level 1 or Level 2.
 

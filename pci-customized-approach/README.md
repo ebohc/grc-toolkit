@@ -1,6 +1,6 @@
 # PCI DSS v4.0.1 Customized Approach Playbook
 
-**Author:** Victor Eboh, Security Compliance Manager (GRC)
+**Author:** Victor Eboh, Team Lead, Security Analyst (GRC)
 
 **Purpose:** A complete, usable methodology for implementing and documenting the PCI DSS v4.0.1 Customized Approach: when it applies, how to build the required Controls Matrix and Targeted Risk Analysis, how to co-design a testing procedure a QSA will actually accept, and a fully worked example from scoping through documentation. Most PCI programs never touch this path. This is written for the ones that need to.
 
@@ -202,4 +202,4 @@ Re-confirm eligibility and re-validate every Customized Approach implementation 
 
 *Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit). Built to work alongside the [PCI DSS v4.0.1 TRA template](../pci-dss-tra) and the [SOC 2 / ISO 27001 / PCI DSS crosswalk](../crosswalk) elsewhere in this repo.*
 
-Victor Eboh, Security Compliance Manager (GRC) | [LinkedIn](https://www.linkedin.com/in/evictorc/)
+Victor Eboh, Team Lead, Security Analyst (GRC) | [GitHub](https://github.com/ebohc)

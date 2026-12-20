@@ -1,6 +1,6 @@
 # Zero-to-Audit-Ready Runbook: Building a GRC Program From Scratch
 
-**Author:** Victor Eboh, Security Compliance Manager (GRC)
+**Author:** Victor Eboh, Team Lead, Security Analyst (GRC)
 
 **Purpose:** The operating sequence for taking an organization with no formal compliance program to a clean first-attempt audit opinion (SOC 2 Type II and/or ISO 27001), and keeping it clean on every cycle after. Written as a runbook, not a framework overview. This assumes you already know what SOC 2 and ISO 27001 require, and documents the order of operations that determines whether the first audit passes or generates a findings list.
 
@@ -214,4 +214,4 @@ Re-validate this runbook's phase sequencing at least once per audit cycle. Frame
 
 *Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit). Built to work alongside the [PCI DSS v4.0.1 TRA template](../pci-dss-tra) and the [SOC 2 / ISO 27001 / PCI DSS crosswalk](../crosswalk) elsewhere in this repo.*
 
-Victor Eboh, Security Compliance Manager (GRC) | [LinkedIn](https://www.linkedin.com/in/evictorc/)
+Victor Eboh, Team Lead, Security Analyst (GRC) | [GitHub](https://github.com/ebohc)

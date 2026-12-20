@@ -147,4 +147,4 @@ try.
 
 *Part of the [IAM Access Analyzer](README.md) reference, in the [GRC Toolkit](https://github.com/ebohc/grc-toolkit).*
 
-Victor Eboh, Security Compliance Manager (GRC) | [LinkedIn](https://www.linkedin.com/in/evictorc/)
+Victor Eboh, Team Lead, Security Analyst (GRC) | [GitHub](https://github.com/ebohc)

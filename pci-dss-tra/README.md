@@ -1,6 +1,6 @@
 # PCI DSS v4.0.1 Targeted Risk Analysis (TRA) Template and Methodology
 
-**Author:** Victor Eboh, Security Compliance Manager (GRC)
+**Author:** Victor Eboh, Team Lead, Security Analyst (GRC)
 **Purpose:** A reusable, audit-ready Targeted Risk Analysis framework built to PCI DSS v4.0.1 Requirement 12.3.1, covering the nine requirements where PCI DSS v4.0.1 lets an entity set its own activity frequency or remediation timing through a TRA.
 
 > **Note on this artifact:** This is an original template built from professional GRC practice. All entity names, environments, findings, and risk ratings below are fictional (**"Meridian Retail Co."**) and provided to demonstrate methodology only. No client, employer, or real-environment data is used anywhere in this document.
@@ -278,4 +278,4 @@ A simple 3×3 qualitative matrix, chosen deliberately over a more elaborate mode
 
 *Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit). See also the [PCI DSS Customized Approach playbook](../pci-customized-approach) and the [control crosswalk](../crosswalk).*
 
-Victor Eboh, Security Compliance Manager (GRC) | [LinkedIn](https://www.linkedin.com/in/evictorc/)
+Victor Eboh, Team Lead, Security Analyst (GRC) | [GitHub](https://github.com/ebohc)

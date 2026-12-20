@@ -1,6 +1,6 @@
 # SOC 2 / ISO 27001:2022 / PCI DSS v4.0.1 Control Crosswalk
 
-**Author:** Victor Eboh, Security Compliance Manager (GRC)
+**Author:** Victor Eboh, Team Lead, Security Analyst (GRC)
 
 **Purpose:** A working control-mapping reference across the three frameworks most compliance teams run simultaneously. Built to reduce duplicate evidence collection and to make the divergences, not just the overlaps, visible, since the divergences are where audit findings actually happen.
 
@@ -178,4 +178,4 @@ This crosswalk reflects SOC 2 (2017 TSC, as revised), ISO/IEC 27001:2022, and PC
 
 *Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit). See also the [PCI DSS v4.0.1 Targeted Risk Analysis template](../pci-dss-tra) referenced throughout this document.*
 
-Victor Eboh, Security Compliance Manager (GRC) | [LinkedIn](https://www.linkedin.com/in/evictorc/)
+Victor Eboh, Team Lead, Security Analyst (GRC) | [GitHub](https://github.com/ebohc)

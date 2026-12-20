@@ -1,6 +1,6 @@
 # Executive Risk Reporting
 
-**Author:** Victor Eboh, Security Compliance Manager (GRC)
+**Author:** Victor Eboh, Team Lead, Security Analyst (GRC)
 
 A board gives security about ten minutes a quarter. This report is built to use that time on decisions.
 
@@ -89,4 +89,4 @@ Blue cells are inputs. Everything else calculates.
 
 *Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit).*
 
-Victor Eboh, Security Compliance Manager (GRC) | [LinkedIn](https://www.linkedin.com/in/evictorc/)
+Victor Eboh, Team Lead, Security Analyst (GRC) | [GitHub](https://github.com/ebohc)

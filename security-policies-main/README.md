@@ -49,4 +49,4 @@ Two gaps to fill if you adopt this set: it has no information classification sta
 
 ---
 
-Victor Eboh, Security Compliance Manager (GRC) | [LinkedIn](https://www.linkedin.com/in/evictorc/)
+Victor Eboh, Team Lead, Security Analyst (GRC) | [GitHub](https://github.com/ebohc)

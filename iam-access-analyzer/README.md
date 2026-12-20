@@ -119,4 +119,4 @@ from now, not just assumed to be.
 
 *Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit).*
 
-Victor Eboh, Security Compliance Manager (GRC) | [LinkedIn](https://www.linkedin.com/in/evictorc/)
+Victor Eboh, Team Lead, Security Analyst (GRC) | [GitHub](https://github.com/ebohc)
