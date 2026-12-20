@@ -7,21 +7,21 @@ from initial intake through to ongoing monitoring.
 
 ## Overview
 
-This process applies to any third party that provides services to your organization —
+This process applies to any third party that provides services to your organization:
 cloud providers, SaaS tools, consultants, and suppliers. Every vendor goes through
 the same steps. The score determines how much attention they get after that.
 
 **The five stages:**
 
-1. Intake — identify the vendor and gather basic information
-2. Score — rate the vendor across four risk factors
-3. Classify — assign a risk level based on the weighted score
-4. Document — record the assessment outcome and evidence
-5. Monitor — schedule the next review based on risk level
+1. Intake: identify the vendor and gather basic information
+2. Score: rate the vendor across four risk factors
+3. Classify: assign a risk level based on the weighted score
+4. Document: record the assessment outcome and evidence
+5. Monitor: schedule the next review based on risk level
 
 ---
 
-## Stage 1 — Intake
+## Stage 1: Intake
 
 **Trigger:** A new vendor is being onboarded, or an existing vendor is due for reassessment.
 
@@ -42,54 +42,54 @@ intake form before any contract is signed or access is granted.
 
 ---
 
-## Stage 2 — Score
+## Stage 2: Score
 
 **Trigger:** Intake form is complete.
 
 **Who does this:** The GRC or security team assigns scores using the four-factor model.
 
-### Factor C — Data access (weight: 40%)
+### Factor C: Data access (weight: 40%)
 
 | Score | Criteria |
 |-------|----------|
-| 1 | No sensitive data — public or non-personal information only |
-| 2 | Internal business data — employee records, financial systems, operational data |
-| 3 | Regulated or sensitive data — PII, PCI, PHI, customer credentials, or IP |
+| 1 | No sensitive data: public or non-personal information only |
+| 2 | Internal business data: employee records, financial systems, operational data |
+| 3 | Regulated or sensitive data: PII, PCI, PHI, customer credentials, or IP |
 
-### Factor D — Integration depth (weight: 30%)
-
-| Score | Criteria |
-|-------|----------|
-| 1 | No integration — standalone tool, no API or system connection |
-| 2 | Moderate integration — some data sync or API connection to internal systems |
-| 3 | Deep integration — core infrastructure, SSO, real-time pipelines, or production systems |
-
-### Factor E — Business criticality (weight: 20%)
+### Factor D: Integration depth (weight: 30%)
 
 | Score | Criteria |
 |-------|----------|
-| 1 | Low impact — business continues normally without this vendor |
-| 2 | Moderate impact — productivity suffers but core operations survive |
-| 3 | Critical — vendor outage causes immediate business disruption or customer downtime |
+| 1 | No integration: standalone tool, no API or system connection |
+| 2 | Moderate integration: some data sync or API connection to internal systems |
+| 3 | Deep integration: core infrastructure, SSO, real-time pipelines, or production systems |
 
-### Factor F — Security posture (weight: 10%)
+### Factor E: Business criticality (weight: 20%)
 
 | Score | Criteria |
 |-------|----------|
-| 1 | Strong — SOC 2 Type II, ISO 27001, or equivalent. Questionnaire fully completed. |
-| 2 | Partial — some certifications or questionnaire partially completed |
-| 3 | Unknown or weak — no certifications, no questionnaire response |
+| 1 | Low impact: business continues normally without this vendor |
+| 2 | Moderate impact: productivity suffers but core operations survive |
+| 3 | Critical: vendor outage causes immediate business disruption or customer downtime |
+
+### Factor F: Security posture (weight: 10%)
+
+| Score | Criteria |
+|-------|----------|
+| 1 | Strong: SOC 2 Type II, ISO 27001, or equivalent. Questionnaire fully completed. |
+| 2 | Partial: some certifications or questionnaire partially completed |
+| 3 | Unknown or weak: no certifications, no questionnaire response |
 
 ### Weighted score formula
 ```
 Weighted Score = (C × 0.4) + (D × 0.3) + (E × 0.2) + (F × 0.1)
 ```
 
-Enter scores into the Excel template — Columns G and H calculate automatically.
+Enter scores into the Excel template. Columns G and H calculate automatically.
 
 ---
 
-## Stage 3 — Classify
+## Stage 3: Classify
 
 | Risk level | Score range | Review cadence | Owner |
 |------------|-------------|----------------|-------|
@@ -119,7 +119,7 @@ Enter scores into the Excel template — Columns G and H calculate automatically
 
 ---
 
-## Stage 4 — Document
+## Stage 4: Document
 
 | Item | Description |
 |------|-------------|
@@ -132,7 +132,7 @@ Enter scores into the Excel template — Columns G and H calculate automatically
 
 ---
 
-## Stage 5 — Monitor
+## Stage 5: Monitor
 
 ### Event-triggered reassessment
 
@@ -159,4 +159,4 @@ Reassess any vendor immediately when:
 ## Related files
 
 - [Vendor Risk Assessment Template (Excel)](../Vendor_Risk_Assessment_Template.xlsx)
-- [Sample Assessment — Amazon AWS](../samples/assessment.md)
+- [Sample Assessment: Amazon AWS](../samples/assessment.md)

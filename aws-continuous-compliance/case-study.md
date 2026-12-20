@@ -135,4 +135,4 @@ proven closed.
 
 *Part of the [AWS Continuous Compliance Monitoring](README.md) reference, in the [GRC Toolkit](https://github.com/ebohc/grc-toolkit).*
 
-Victor Eboh, GRC Lead | [LinkedIn](https://www.linkedin.com/in/evictorc/)
+Victor Eboh, Security Compliance Manager (GRC) | [LinkedIn](https://www.linkedin.com/in/evictorc/)

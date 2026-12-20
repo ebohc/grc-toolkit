@@ -1,10 +1,10 @@
-> Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit) — a broader collection of GRC artifacts.
+> Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit), a broader collection of GRC artifacts.
 >
 >
 > # Vendor Risk Assessment Framework
 
 A practical, ready-to-use framework for scoring and managing third-party vendor risk.
-Built on real GRC workflows — no expensive software required.
+Built on real GRC workflows, no expensive software required.
 
 ---
 
@@ -22,7 +22,7 @@ Formulas pre-loaded. Works in Excel and Google Sheets.
 | Folder/File | What's inside |
 |-------------|---------------|
 | `Vendor_Risk_Assessment_Template.xlsx` | Excel risk register with auto-scoring |
-| `samples/assessment.md` | Worked assessment example — Amazon AWS |
+| `samples/assessment.md` | Worked assessment example (Amazon AWS) |
 | `process/vendor-review-process.md` | Step-by-step vendor review workflow |
 
 ---
@@ -42,9 +42,9 @@ Each factor is scored 1 (low risk) to 3 (high risk).
 The template calculates a weighted score and assigns High, Medium, or Low automatically.
 
 **Thresholds:**
-- High — score 2.5 and above → quarterly review
-- Medium — score 1.5 to 2.4 → annual review
-- Low — below 1.5 → biennial review
+- High: score 2.5 and above → quarterly review
+- Medium: score 1.5 to 2.4 → annual review
+- Low: below 1.5 → biennial review
 
 ---
 
@@ -52,10 +52,10 @@ The template calculates a weighted score and assigns High, Medium, or Low automa
 
 The Excel file has four tabs:
 
-- **Vendor Risk Register** — live register with auto-calculated scores and portfolio summary
-- **Scoring Guide** — complete 1–2–3 reference for every factor
-- **Sample: Amazon AWS** — fully worked real-world assessment
-- **Blank Template** — 30 rows ready for your own vendors
+- **Vendor Risk Register**: live register with auto-calculated scores and portfolio summary
+- **Scoring Guide**: complete 1–2–3 reference for every factor
+- **Sample: Amazon AWS**: fully worked real-world assessment
+- **Blank Template**: 30 rows ready for your own vendors
 
 ---
 

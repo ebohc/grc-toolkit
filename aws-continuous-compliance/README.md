@@ -105,9 +105,9 @@ rules.
 | [`rds-storage-encrypted`](https://docs.aws.amazon.com/config/latest/developerguide/rds-storage-encrypted.html) | RDS instances encrypt storage | Section 2 (Storage) | PR.DS | Req. 3.5 |
 | [`cloudtrail-enabled`](https://docs.aws.amazon.com/config/latest/developerguide/cloudtrail-enabled.html) | CloudTrail is enabled account-wide | Section 3 (Logging) | PR.PS, DE.CM | Req. 10 |
 | [`cloud-trail-log-file-validation-enabled`](https://docs.aws.amazon.com/config/latest/developerguide/cloud-trail-log-file-validation-enabled.html) | CloudTrail log integrity validation is on | Section 3 (Logging) | PR.PS | Req. 10.5 |
-| [`vpc-flow-logs-enabled`](https://docs.aws.amazon.com/config/latest/developerguide/vpc-flow-logs-enabled.html) | VPC Flow Logs are capturing network traffic | Section 5 (Networking) | DE.CM | Req. 10 |
+| [`vpc-flow-logs-enabled`](https://docs.aws.amazon.com/config/latest/developerguide/vpc-flow-logs-enabled.html) | VPC Flow Logs are capturing network traffic | Section 3 (Logging) | DE.CM | Req. 10 |
 | [`restricted-ssh`](https://docs.aws.amazon.com/config/latest/developerguide/restricted-ssh.html) | No security group allows unrestricted inbound SSH | Section 5 (Networking) | PR.AA, PR.IR | Req. 1 |
-| [`guardduty-enabled-centralized`](https://docs.aws.amazon.com/config/latest/developerguide/guardduty-enabled-centralized.html) | GuardDuty is enabled across the org | Section 4 (Monitoring) | DE.CM | Req. 11.5 |
+| [`guardduty-enabled-centralized`](https://docs.aws.amazon.com/config/latest/developerguide/guardduty-enabled-centralized.html) | GuardDuty is enabled across the org | Not a CIS v3.0 recommendation | DE.CM | Req. 11.5 |
 
 ### GuardDuty finding categories
 
@@ -116,7 +116,7 @@ rules.
 | [`UnauthorizedAccess:EC2/SSHBruteForce`](https://docs.aws.amazon.com/guardduty/latest/ug/guardduty_finding-types-ec2.html) | Brute force attempt against an EC2 instance | DE.CM, DE.AE | Req. 10, Req. 11.5 |
 | [`UnauthorizedAccess:IAMUser/ConsoleLoginSuccess.B`](https://docs.aws.amazon.com/guardduty/latest/ug/guardduty_finding-types-iam.html) | Console login from an anomalous or unusual source | DE.AE | Req. 10, Req. 8 |
 | [`UnauthorizedAccess:IAMUser/InstanceCredentialExfiltration.OutsideAWS`](https://docs.aws.amazon.com/guardduty/latest/ug/guardduty_finding-types-iam.html) | Instance credentials used from outside AWS | DE.AE, RS.AN | Req. 8, Req. 10 |
-| [`PrivilegeEscalation:IAMUser/AdministrativePermissions`](https://docs.aws.amazon.com/guardduty/latest/ug/guardduty_finding-types-iam.html) | An identity granted itself elevated permissions | DE.AE, PR.AA | Req. 7, Req. 8 |
+| [`PrivilegeEscalation:IAMUser/AnomalousBehavior`](https://docs.aws.amazon.com/guardduty/latest/ug/guardduty_finding-types-iam.html) | An identity called privilege-granting APIs in an anomalous way | DE.AE, PR.AA | Req. 7, Req. 8 |
 | [`Recon:EC2/PortProbeUnprotectedPort`](https://docs.aws.amazon.com/guardduty/latest/ug/guardduty_finding-types-ec2.html) | Port scanning activity against an unprotected port | DE.CM, DE.AE | Req. 11.5 |
 | [`CryptoCurrency:EC2/BitcoinTool.B`](https://docs.aws.amazon.com/guardduty/latest/ug/guardduty_finding-types-ec2.html) | Instance communicating with cryptocurrency mining infrastructure | DE.AE, RS.AN | Req. 11.5 |
 | [`UnauthorizedAccess:EC2/TorClient`](https://docs.aws.amazon.com/guardduty/latest/ug/guardduty_finding-types-ec2.html) | Instance communicating with the Tor network | DE.AE | Req. 11.5 |
@@ -190,4 +190,4 @@ periodic review.
 
 *Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit).*
 
-Victor Eboh, GRC Lead | [LinkedIn](https://www.linkedin.com/in/evictorc/)
+Victor Eboh, Security Compliance Manager (GRC) | [LinkedIn](https://www.linkedin.com/in/evictorc/)

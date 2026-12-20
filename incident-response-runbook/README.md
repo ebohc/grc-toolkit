@@ -1,6 +1,6 @@
 # Incident Response Playbook & Template
 
-A reusable incident response template built around NIST SP 800-61, using a real case study to show how it actually plays out. The February 2024 ransomware attack on Change Healthcare, the largest healthcare data breach in US history so far, with around 190 million people affected.
+A reusable incident response template built around NIST SP 800-61, using a real case study to show how it actually plays out. The February 2024 ransomware attack on Change Healthcare, the largest healthcare data breach in US history so far, with about 192.7 million people affected.
 
 Built for GRC folks, security analysts, and auditors who want something they can actually use, not just another framework diagram.
 
@@ -18,9 +18,22 @@ Built for GRC folks, security analysts, and auditors who want something they can
 - Tabs marked **(TEMPLATE)** are blank, meant for you to fill in for your own org or a client.
 - Tabs marked **(CASE STUDY)** show Change Healthcare mapped into the same structure, so you can see it applied before you use it yourself.
 - Yellow cells are where you're meant to type.
-- It follows NIST SP 800-61's four phases (Preparation, Detection & Analysis, Containment/Eradication/Recovery, Post-Incident Activity) and cross-maps to NIST CSF 2.0, ISO 27001, HIPAA, and SOC 2 on the mapping tab.
+- It follows the four phases of NIST SP 800-61 Rev. 2 (Preparation, Detection & Analysis, Containment/Eradication/Recovery, Post-Incident Activity) and cross-maps to NIST CSF 2.0, ISO 27001, HIPAA, and SOC 2 on the mapping tab.
 
 Use it to study how a real breach lines up against the framework, or just take the structure and use it for your own IR docs or a tabletop exercise.
+
+## Which version of NIST 800-61 this uses
+
+NIST replaced Revision 2 with Revision 3 in April 2025. Revision 3 drops the standalone four-phase handbook format and organizes incident response around the six CSF 2.0 Functions. This playbook keeps the Revision 2 phases because responders still run an incident in that order. If you need to report against the current publication, use this mapping:
+
+| Revision 2 phase (used here) | Revision 3 / CSF 2.0 Functions |
+|---|---|
+| Preparation | Govern, Identify, Protect |
+| Detection & Analysis | Detect, Respond |
+| Containment, Eradication & Recovery | Respond, Recover |
+| Post-Incident Activity | Identify (Improvement) |
+
+Source: [NIST SP 800-61 Rev. 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final)
 
 ## Why this incident
 
@@ -34,4 +47,4 @@ This is a public portfolio project, built for learning and to show real hands-on
 
 *Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit), alongside a PCI DSS v4.0.1 Targeted Risk Analysis template, a SOC 2 / ISO 27001 / PCI DSS control crosswalk, a zero-to-audit-ready program runbook, a PCI DSS Customized Approach playbook, and a vulnerability scan coverage reference.*
 
-Victor Eboh, GRC Lead | [LinkedIn](https://www.linkedin.com/in/evictorc/) 
+Victor Eboh, Security Compliance Manager (GRC) | [LinkedIn](https://www.linkedin.com/in/evictorc/) 

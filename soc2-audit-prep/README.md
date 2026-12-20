@@ -1,4 +1,4 @@
-> Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit) — a broader collection of GRC artifacts.
+> Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit), a broader collection of GRC artifacts.
 >
 > # SOC 2 Audit Prep
 
@@ -20,7 +20,7 @@ Dropdowns, conditional formatting, and formulas pre-loaded.
 
 | Tab | What's inside |
 |-----|---------------|
-| Readiness Dashboard | Overall readiness % across all 5 Trust Service Criteria with live formulas |
+| Readiness Dashboard | Readiness % for all five categories, calculated from the Evidence Tracker statuses |
 | Evidence Tracker | 36 controls mapped to TSC with evidence required, owner, and status |
 | Control Testing Log | 15 key controls with test procedures and sample sizes |
 | Gap Assessment | 10 common pre-audit gaps with risk rating and remediation owner |

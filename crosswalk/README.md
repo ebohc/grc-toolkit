@@ -1,6 +1,6 @@
 # SOC 2 / ISO 27001:2022 / PCI DSS v4.0.1 Control Crosswalk
 
-**Author:** Victor Eboh, GRC Lead, Information Security & Compliance
+**Author:** Victor Eboh, Security Compliance Manager (GRC)
 
 **Purpose:** A working control-mapping reference across the three frameworks most compliance teams run simultaneously. Built to reduce duplicate evidence collection and to make the divergences, not just the overlaps, visible, since the divergences are where audit findings actually happen.
 
@@ -43,7 +43,7 @@ The risk in treating them as fully interchangeable is the opposite failure: assu
 |---|---|---|---|---|
 | Access Control (Logical) | CC6.1, CC6.2, CC6.3 | A.5.15, A.5.16, A.5.18, A.8.2, A.8.3 | Req. 7, Req. 8 | Strong overlap; PCI most prescriptive |
 | Privileged Access | CC6.3 | A.8.2 | Req. 7.2, Req. 8.2 | Strong overlap |
-| Encryption / Cryptography | CC6.1 (Confidentiality category) | A.8.24 | Req. 3, Req. 4 | Intent aligned; PCI mandates specific technical detail |
+| Encryption / Cryptography | CC6.1, CC6.7 | A.8.24 | Req. 3, Req. 4 | Intent aligned; PCI mandates specific technical detail |
 | Vulnerability Management | CC7.1 | A.8.8 | Req. 6, Req. 11.3 | Intent aligned; PCI mandates scan cadence and remediation SLA |
 | Logging & Monitoring | CC7.2 | A.8.15, A.8.16 | Req. 10 | PCI most prescriptive (retention, review frequency) |
 | Incident Response | CC7.3, CC7.4 | A.5.24, A.5.25, A.5.26, A.5.27 | Req. 12.10 | Near-identical intent across all three |
@@ -64,7 +64,7 @@ The risk in treating them as fully interchangeable is the opposite failure: assu
 
 **PCI DSS v4.0.1:** Req. 7 (restrict access by business need to know), Req. 8 (identify users and authenticate access)
 
-All three require least-privilege provisioning and periodic access review. The meaningful divergence is authentication strength: PCI DSS v4.0.1 mandates MFA for **all** access into the CDE, including local/on-premise access, a change from v3.2.1, where MFA was only required for remote access. SOC 2 and ISO 27001 leave MFA scope to the entity's own risk assessment. A control built to PCI's bar satisfies the other two; the reverse is not guaranteed.
+All three require least-privilege provisioning and periodic access review. The meaningful divergence is authentication strength: PCI DSS v4.0.1 mandates MFA for **all non-console** access into the CDE, including from inside the corporate network, a change from v3.2.1, where MFA covered remote access and administrators' non-console access. The v4.0.1 rule (8.4.2) covers all non-console access, with an exception for accounts that use only phishing-resistant authentication. SOC 2 and ISO 27001 leave MFA scope to the entity's own risk assessment. A control built to PCI's bar satisfies the other two; the reverse is not guaranteed.
 
 ### Privileged Access
 **SOC 2:** CC6.3
@@ -76,13 +76,13 @@ All three require least-privilege provisioning and periodic access review. The m
 Strong overlap across all three. The shared control is a documented access control model, unique account ownership (no shared/generic accounts for administrative functions), and evidence of periodic entitlement review. A single privileged-access-review process, run quarterly, satisfies all three frameworks' evidence expectations.
 
 ### Encryption / Cryptography
-**SOC 2:** CC6.1, under the Confidentiality Trust Services Category where elected
+**SOC 2:** CC6.1 (encryption at rest and key protection), CC6.7 (data in transit)
 
 **ISO 27001:2022:** A.8.24 (use of cryptography)
 
 **PCI DSS v4.0.1:** Req. 3 (protect stored account data), Req. 4 (protect data in transit)
 
-This is the domain with the widest gap between principle and prescription. ISO 27001's A.8.24 says encryption decisions should follow the organization's risk assessment. It does not specify algorithms, key lengths, or rotation cadence. PCI DSS Req. 3.5 does: cryptographic keys used to protect stored account data must be stored in two or fewer locations, documented in a formal key-management program, and rotated at least annually (or on suspected compromise). A crosswalk that treats "we encrypt data at rest" as sufficient evidence for all three frameworks will pass ISO and SOC 2 review and fail a PCI QSA's request for the key-management program documentation.
+This is the domain with the widest gap between principle and prescription. ISO 27001's A.8.24 says encryption decisions should follow the organization's risk assessment. It does not specify algorithms, key lengths, or rotation cadence. PCI DSS Req. 3.6 and 3.7 go much further: keys protecting stored account data must be held in the fewest possible locations, with access limited to the fewest custodians, under documented key-management procedures. Keys must be changed at the end of a defined cryptoperiod and replaced when compromise is suspected. PCI does not set the cryptoperiod for you. It expects you to define one and show you follow it. A crosswalk that treats "we encrypt data at rest" as sufficient evidence for all three frameworks will pass ISO and SOC 2 review and fail a PCI QSA's request for the key-management program documentation.
 
 ### Vulnerability Management
 **SOC 2:** CC7.1
@@ -91,7 +91,7 @@ This is the domain with the widest gap between principle and prescription. ISO 2
 
 **PCI DSS v4.0.1:** Req. 6 (develop and maintain secure systems), Req. 11.3 (internal and external vulnerability scanning)
 
-PCI is the only one of the three with a fixed scan cadence baked into the requirement itself: quarterly external ASV scans (with passing results), and internal scanning aligned to the entity's own risk ranking under 11.3.1.1, exactly the kind of activity-frequency TRA covered in the [PCI DSS TRA template](../pci-dss-tra) in this repo. ISO and SOC 2 require a vulnerability management process but leave frequency to the entity's risk determination. Running PCI's cadence as the baseline satisfies the other two frameworks' evidence expectations without extra work.
+PCI is the only one of the three with a fixed scan cadence baked into the requirement itself: quarterly external ASV scans with passing results (11.3.2) and quarterly internal scans (11.3.1). What stays flexible is how quickly you fix internal findings ranked below high or critical. That timing comes from a TRA under 11.3.1.1, covered in the [PCI DSS TRA template](../pci-dss-tra). ISO and SOC 2 require a vulnerability management process but leave frequency to the entity's risk determination. Running PCI's cadence as the baseline satisfies the other two frameworks' evidence expectations without extra work.
 
 ### Logging & Monitoring
 **SOC 2:** CC7.2
@@ -125,7 +125,7 @@ Strong overlap on the core control (documented approval, testing, and rollback p
 
 **ISO 27001:2022:** A.5.19 (supplier relationships), A.5.20 (addressing security in supplier agreements), A.5.21 (ICT supply chain), A.5.22 (monitoring supplier services)
 
-**PCI DSS v4.0.1:** Req. 12.8 (TPSP relationships managed), Req. 12.9 (written acknowledgment of responsibility)
+**PCI DSS v4.0.1:** Req. 12.8 (TPSP relationships managed, including the written agreement in 12.8.2), Req. 12.9 (the service provider's own duty to acknowledge responsibility in writing)
 
 See Section 5. This is one of the two domains where PCI requires something structurally absent from the other frameworks.
 
@@ -136,7 +136,7 @@ See Section 5. This is one of the two domains where PCI requires something struc
 
 **PCI DSS v4.0.1:** Req. 9 (restrict physical access to cardholder data)
 
-Scope is the divergence, not intent. ISO and SOC 2 physical controls apply enterprise-wide. PCI's Req. 9 applies only to locations where the CDE physically exists, but within that scope, PCI adds specifics the others don't carry, including periodic inspection of point-of-interaction devices for tampering (Req. 9.4, itself a TRA-eligible frequency control under 9.4.1.1).
+Scope is the divergence, not intent. ISO and SOC 2 physical controls apply enterprise-wide. PCI's Req. 9 applies only to locations where the CDE physically exists, but within that scope, PCI adds specifics the others don't carry, including periodic inspection of point-of-interaction devices for tampering (Req. 9.5.1.2, with the frequency set by a TRA under 9.5.1.2.1).
 
 ### Risk Assessment
 **SOC 2:** CC3.1 – CC3.4
@@ -162,11 +162,11 @@ Strong overlap on the base requirement (documented, recurring training program).
 
 Two domains where mapping a single control across all three actively risks an audit finding if you stop at "these are basically the same":
 
-**Vendor/Third-Party Risk (PCI Req. 12.9).** PCI DSS is the only framework of the three that requires a *written acknowledgment from the third-party service provider itself*, not just your own vendor risk assessment of them, stating they are responsible for the security of cardholder data they possess or otherwise store, process, or transmit. ISO's A.5.20 and SOC 2's CC9.2 both expect strong contractual security terms, but neither requires this specific bilateral written acknowledgment as a named artifact. A vendor risk program built only to ISO/SOC 2 expectations will be missing a document a PCI QSA will explicitly ask for by name.
+**Vendor/Third-Party Risk (PCI Req. 12.8.2 and 12.9).** PCI DSS is the only framework of the three that requires a *written acknowledgment from the third-party service provider itself*, not just your own vendor risk assessment of them, stating they are responsible for the security of cardholder data they possess or otherwise store, process, or transmit. ISO's A.5.20 and SOC 2's CC9.2 both expect strong contractual security terms, but neither requires this specific bilateral written acknowledgment as a named artifact. A vendor risk program built only to ISO/SOC 2 expectations will be missing a document a PCI QSA will explicitly ask for by name.
 
 This is also where the most common real-world PCI scope mistake happens, and it's worth naming because it catches experienced teams as often as new ones. A merchant outsources checkout entirely to a compliant payment provider, qualifies for the simplified SAQ A, and reasonably assumes the scope question is closed. It usually isn't. The PCI Council is explicit that outsourcing reduces scope, it does not remove responsibility: the merchant still has to validate its own compliance, maintain the Req. 12.8.2 written agreement, and monitor the provider's status at least annually under Req. 12.8.4. The scope boundary breaks in a specific, ordinary way: a customer calls in with a billing dispute or wants to place an order by phone, and someone in the back office types the card number into a form to process it. That phone line and that workstation just entered the cardholder data environment. Nobody approved it, nobody built a control for it, and SAQ A no longer applies the moment it happens. The fix isn't more paperwork on the outsourced channel. It's mapping every channel data can actually move through, including the ones nobody designed on purpose, not just the one the SAQ was scoped against.
 
-**Encryption Key Management (PCI Req. 3.5–3.6).** Covered in Section 4, repeated here because it's the single most common gap: ISO and SOC 2 accept "we have an encryption policy driven by our risk assessment." PCI wants the key-management program itself as a document: custody, storage location count, rotation schedule, and split-knowledge/dual-control procedures for manual key operations. Teams that build encryption controls to ISO's principle-based standard first, then try to retrofit PCI evidence later, consistently find this is where the retrofit takes the longest.
+**Encryption Key Management (PCI Req. 3.6 and 3.7).** Covered in Section 4, repeated here because it's the single most common gap: ISO and SOC 2 accept "we have an encryption policy driven by our risk assessment." PCI wants the key-management program itself as a document: custody, storage locations, defined cryptoperiods, and split-knowledge/dual-control procedures for manual key operations. Teams that build encryption controls to ISO's principle-based standard first, then try to retrofit PCI evidence later, consistently find this is where the retrofit takes the longest.
 
 ---
 
@@ -178,4 +178,4 @@ This crosswalk reflects SOC 2 (2017 TSC, as revised), ISO/IEC 27001:2022, and PC
 
 *Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit). See also the [PCI DSS v4.0.1 Targeted Risk Analysis template](../pci-dss-tra) referenced throughout this document.*
 
-Victor Eboh, GRC Lead | [LinkedIn](https://www.linkedin.com/in/evictorc/)
+Victor Eboh, Security Compliance Manager (GRC) | [LinkedIn](https://www.linkedin.com/in/evictorc/)
