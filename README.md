@@ -42,6 +42,7 @@ Company examples use a fictional business called Meridian Retail Co. unless the 
 - [Data Classification and Loss Prevention](./data-classification-dlp): four levels, channel rules, and a tuning gate before blocking
 
 **AI governance**
+- [AI Guardrails Playbook](./ai-guardrails-playbook): what the GRC manager does when the company starts using AI, with a 90-day plan and ten scenarios from shadow AI to AI agents
 - [AI Impact Assessment](./ai-impact-assessment): a hiring-screening tool assessed for harm to applicants, with a fairness test and a signed decision
 - [ISO 42001 Statement of Applicability](./iso-42001-statement-of-applicability): all clauses and 38 Annex A controls, with a certification readiness verdict
 - [LLM Application Security Review](./llm-application-security-review): a customer chatbot with refund powers tested against the OWASP Top 10 for LLM Applications 2026
