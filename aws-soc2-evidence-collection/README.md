@@ -73,6 +73,22 @@ all twelve months.
 
 ---
 
+---
+
+## Judgment calls
+
+**System exports beat screenshots.** Config compliance history and CloudTrail exports carry their own timestamps and cover the whole period. A screenshot shows one moment and invites the question of what the other eleven months looked like.
+
+**Alarm on logging being turned off.** `StopLogging` is in the event table for a reason. Turning off cloud logging is a known attacker step (MITRE ATT&CK T1562.008). An alarm on that one event protects every other piece of evidence.
+
+**A passing rule is not a good design.** `access-keys-rotated` passes when keys are rotated every 90 days. The better answer is no long-lived keys at all, with people signing in through IAM Identity Center and workloads using roles. Pass the rule, but aim past it.
+
+## What a reviewer would flag
+
+1. **AWS evidence covers configuration, not people.** Config proves MFA was on. It cannot prove that managers reviewed access every quarter, that new hires finished training, or that a change was approved before it shipped. Those still need tickets and sign-offs.
+2. **One account.** The checklist assumes a single AWS account. With several, use an organization trail and a Config aggregator, or the evidence will have gaps that match your account list.
+3. **Rule names change.** AWS adds and renames managed rules. Check each rule against the current list before an audit period starts.
+
 ## Related resources
 
 **[SOC 2 Audit Prep](../soc2-audit-prep/)**

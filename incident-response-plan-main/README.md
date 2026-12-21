@@ -56,6 +56,24 @@ Run it with your IR team in about two hours, no preparation needed.
 
 ---
 
+---
+
+## Judgment calls
+
+**Isolate, do not shut down.** The tabletop's second inject asks whether to power off the file server. The expected answer is no. Pull it off the network and capture memory first, because shutting down erases the evidence of how the attacker got in.
+
+**The backup inject is the real test.** Inject 3 reveals the last restore test was 6 months ago. Most teams discover during the exercise that nobody knows the restore time. That single finding usually justifies the whole tabletop.
+
+**One severity matrix, used by everyone.** Two people should rate the same incident the same way. The matrix ties each level to criteria, a response time, who gets told, and who leads, so the rating triggers the response instead of starting a debate.
+
+**The post-mortem is not optional.** The last inject has someone suggest skipping it because the team is tired. The template sets a 5-day deadline after closure, because after two weeks people remember a cleaner story than what happened.
+
+## What a reviewer would flag
+
+1. **Severity follows business impact, not legal clocks.** A small leak of personal data can rate Medium while a 72-hour GDPR deadline is already running, or while PIPEDA's duty to report to the Privacy Commissioner as soon as feasible applies. Any confirmed exposure of personal data should start the notification assessment, whatever the severity.
+2. **One scenario.** Ransomware is the right first tabletop. A compromised vendor or a business email compromise wire fraud tests different people, such as finance and procurement.
+3. **No contact list.** The RACI names roles. In an incident at 2 a.m., the plan also needs names, phone numbers that work without company email, and the cyber insurer's hotline.
+
 ## Disclaimer
 
 These templates are based on real GRC workflows and adapted for educational 

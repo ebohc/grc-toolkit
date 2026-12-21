@@ -68,6 +68,22 @@ in the workbook is explained here.
 
 ---
 
+---
+
+## Judgment calls
+
+**Two views of every control.** The analyst needs to know what to build. The auditor needs to know what to ask for and what failure looks like. The same control fails for different reasons from each side, so the workbook shows both on one row.
+
+**Build a control once, then map it.** The Framework Map shows 30 control domains across all nine frameworks. A single access review process can satisfy SOC 2, ISO 27001, PCI DSS, and HIPAA at once. Building it four times is the most common waste in a new compliance program.
+
+**ITGC sits beside the frameworks.** It is not a standard you certify against, but every SOX audit tests it, and it overlaps heavily with SOC 2 access and change controls. Leaving it out would hide that overlap.
+
+## What a reviewer would flag
+
+1. **Crosswalks overstate equivalence.** Two frameworks can name the same domain and still ask for different things. PCI DSS sets exact frequencies, such as quarterly external scans by an approved vendor. SOC 2 lets you choose your own frequency. A mapped control can pass one and fail the other.
+2. **HIPAA's required and addressable specifications are not split out.** Addressable does not mean optional. It means you document why an alternative is reasonable. The tab should mark which is which.
+3. **Breadth over depth.** Nine frameworks in one workbook means a summary of each. Use it to plan and to find overlap, then work from the official text for the framework you are certifying against.
+
 ## Related resources
 
 **[SOC 2 Audit Prep Toolkit](../soc2-audit-prep/)**  

@@ -58,6 +58,24 @@ Track all remediation actions with owners and due dates.
 
 ---
 
+---
+
+## Judgment calls
+
+**Test yourself the way the auditor will.** The Control Testing Log uses fixed samples: 25 user accounts, 10 leavers, 15 changes, 5 incidents. Pulling the same kind of sample a month before fieldwork means you find the first exception, not the auditor. That leaves time to fix the process and write down what happened, so the report shows an explained exception and a corrected control instead of a surprise.
+
+**Every request maps to the criterion it is tested under.** Each PBC request carries the same SOC 2 criterion as its test in the Control Testing Log. When the two disagree, the auditor's request list and your evidence folders stop lining up, and people spend fieldwork hunting for files that exist.
+
+**The gaps listed are the ones that become exceptions.** The Gap Assessment example is built from the usual failures: MFA on admins only, leavers kept active for days against a 24-hour standard, emergency changes with no ticket, and backups that were never restored. Each one is cheap to fix 90 days out and expensive to explain during fieldwork.
+
+**48 hours on every request.** Slow answers stretch fieldwork and draw follow-up questions. A team that answers fast is easier to trust on everything else.
+
+## What a reviewer would flag
+
+1. **Point-in-time evidence.** The tracker records evidence once. A Type II report covers the whole period, so a screenshot from the last month says nothing about the first eleven. System exports with dates, such as the [AWS evidence approach](../aws-soc2-evidence-collection), are stronger.
+2. **Sample sizes are fixed.** They suit a 12-month period with a mid-sized population. A smaller company with 6 leavers tests all 6. Agree sample sizes with your auditor before you test.
+3. **Testing is weighted to Security.** 13 of the 15 control tests are Common Criteria and 2 are Availability. Confidentiality, Processing Integrity, and Privacy have evidence items but no tests. Most first reports cover Security alone, which is why. Add tests for the others before you add them to the report scope.
+
 ## Disclaimer
 
 These templates are based on real SOC 2 audit workflows and adapted for 

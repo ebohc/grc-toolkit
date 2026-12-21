@@ -66,6 +66,22 @@ Start with the Overview tab. Use CPCSC vs CMMC to scope cross-border impact. Use
 
 ---
 
+---
+
+## Judgment calls
+
+**Shrink the boundary before you implement.** Level 2 has 98 controls, and every system that touches specified information is in scope. Putting that information into a small, separate environment, such as a dedicated tenant used only for defence work, can cut the scope from the whole company to a handful of systems. It is usually the biggest cost decision in the program.
+
+**Treat Level 1 as evidence, not a form.** Level 1 is a self-assessment, but it is still an attestation to the Government of Canada. The checklist pairs every question with the evidence to keep, because an attestation you cannot back up is a false statement.
+
+**Plan for two programs if you sell across the border.** There is no mutual recognition between CPCSC and the US CMMC. One set of controls can serve both, since both build on NIST SP 800-171 (different revisions), but the assessments, certificates, and evidence formats are separate.
+
+## What a reviewer would flag
+
+1. **The program is still moving.** ITSP.10.171 had a second release in October 2025, which changed its terms. Level 2 and Level 3 guidance is still being published. Check the official CCCS and PSPC pages before relying on any control text here.
+2. **Level 3 is a placeholder.** Its requirements are not final, so the template describes it but does not plan for it.
+3. **No cost model.** A Level 2 assessment by an accredited body, plus remediation, is a large spend for a small supplier. The gap assessment shows the work but not the price.
+
 ## Disclaimer
 
 This template is a practitioner's guide, not a legal or regulatory opinion. It reflects ITSP.10.171 requirements as understood at the time of publication. CPCSC is a live programme and its scope, timelines, and assessment guidance continue to evolve. Always confirm current requirements against the official CCCS and PSPC publications before certifying.
