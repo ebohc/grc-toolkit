@@ -41,6 +41,12 @@ Company examples use a fictional business called Meridian Retail Co. unless the 
 - [Vendor Risk Framework](./vendor-risk-assessment-framework): weighted scoring and review cycles set by risk
 - [Data Classification and Loss Prevention](./data-classification-dlp): four levels, channel rules, and a tuning gate before blocking
 
+**AI governance**
+- [AI Impact Assessment](./ai-impact-assessment): a hiring-screening tool assessed for harm to applicants, with a fairness test and a signed decision
+- [ISO 42001 Statement of Applicability](./iso-42001-statement-of-applicability): all clauses and 38 Annex A controls, with a certification readiness verdict
+- [LLM Application Security Review](./llm-application-security-review): a customer chatbot with refund powers tested against the OWASP Top 10 for LLM Applications 2026
+- [Canadian AI Compliance](./canadian-ai-compliance): which AI rules apply in Canada with no federal AI law, decided by twelve questions
+
 **Resilience and response**
 - [Incident Response Runbook](./incident-response-runbook): the Change Healthcare breach worked through hour by hour
 - [Incident Response Plan Templates](./incident-response-plan-main): severity matrix, responsibility chart, and a tabletop exercise
