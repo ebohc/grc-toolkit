@@ -21,16 +21,18 @@ flowchart LR
     L -.->|fails after retries| SNS
 ```
 
-| Layer | What it does | Security Hub control it closes |
+| Layer | What it does | Security Hub CSPM control it closes |
 |---|---|---|
-| CloudTrail | Logs every API call in every region, with tamper detection, encrypted, sent to CloudWatch for alarms | CloudTrail.1, .2, .4, .5 |
+| CloudTrail | Logs every API call in every region, with tamper detection, encrypted, sent to CloudWatch for alarms | CloudTrail.1, .2, .4 |
 | Root alarm | Emails you, usually within 15 minutes, whenever the root user is used | CIS monitoring guidance |
-| AWS Config | Records every resource change. Security Hub needs it to score most controls | Config.1 |
+| AWS Config | Records every resource change. Security Hub CSPM needs it to score most controls | Config.1 |
 | GuardDuty | Detects threats from CloudTrail, VPC flow, and DNS logs | GuardDuty.1 |
-| Security Hub | Scores the account against CIS AWS Foundations v3.0 and AWS Foundational Security Best Practices | |
+| Security Hub CSPM | Scores the account against CIS AWS Foundations v5.0.0 and AWS Foundational Security Best Practices | |
 | Account guardrails | S3 public access blocked account-wide, EBS encrypted by default, password policy, external access analyzer, security contact | S3.1, EC2.7, IAM.7, IAM.28, Account.1 |
 | Budget alarm | Emails at 80% of a monthly limit. Stolen keys are most often used for crypto mining, and the bill shows it first | |
 | Quarantine function | Contains compromised instances and keys automatically | |
+
+**A note on names.** In 2025 AWS renamed the original Security Hub to Security Hub CSPM and gave the Security Hub name to a newer service that correlates findings across GuardDuty, Inspector, and CSPM. This project deploys CSPM, which the newer service needs switched on anyway. It uses CIS v5.0.0, the newest CIS version CSPM supports. That version drops the old requirement to send CloudTrail to CloudWatch Logs. The trail still does, because the root alarm depends on it.
 
 ## How the response works
 
@@ -94,16 +96,16 @@ The tests prove the instance keeps running, the isolation group has zero rules i
 2. **Isolation does not cut connections already open.** Changing a security group stops new connections. AWS keeps existing tracked connections alive. A full playbook also applies a deny-all network ACL to the subnet, which affects every instance in it. That is why it is a person's call, not automatic.
 3. **Auto Scaling can undo containment.** If the instance belongs to an Auto Scaling group, the group can mark it unhealthy and replace it, which terminates the evidence. The function should detach the instance from the group first. Not built yet.
 4. **The simulator has gaps.** moto reports an instance's original security groups alongside new ones after a change, which real AWS does not. The tests read the stored value to work around it, and the workaround is commented in the code.
-5. **One region, one account.** GuardDuty and Security Hub are regional. A company needs this in every region it uses, managed from a delegated admin account through AWS Organizations.
+5. **One region, one account.** GuardDuty and Security Hub CSPM are regional. A company needs this in every region it uses, managed from a delegated admin account through AWS Organizations.
 6. **No log bucket access logs or cross-region copy.** Both are accepted gaps for one account, written into the scan exceptions. A regulated company would add both.
 7. **Root account steps are manual.** Hardware MFA on root (IAM.6), no root access keys (IAM.4), and moving people to IAM Identity Center cannot be done in Terraform. They are listed in the deploy steps below.
 
 ## Framework mapping
 
-| Control | ISO 27001:2022 | NIST CSF 2.0 | CIS Controls v8 | SOC 2 |
+| Control | ISO 27001:2022 | NIST CSF 2.0 | CIS Controls v8.1 | SOC 2 |
 |---|---|---|---|---|
 | CloudTrail in every region with validation | 8.15 Logging | DE.CM-09, PR.PS-04 | 8.2 Collect audit logs | CC7.2 |
-| GuardDuty and Security Hub | 8.16 Monitoring activities | DE.CM-01, DE.AE-02 | 13.1 Centralize security event alerting | CC7.2 |
+| GuardDuty and Security Hub CSPM | 8.16 Monitoring activities | DE.CM-01, DE.AE-02 | 13.1 Centralize security event alerting | CC7.2 |
 | Automatic containment | 5.26 Response to information security incidents | RS.MI-01 | 17.4 Establish an incident response process | CC7.4 |
 | Forensic snapshots and tags | 5.28 Collection of evidence | RS.AN-03 | 17.4 Establish an incident response process | CC7.4 |
 | Account guardrails | 8.9 Configuration management | PR.PS-01 | 4.1 Secure configuration process | CC6.1, CC6.6 |
@@ -128,7 +130,7 @@ Then, by hand:
 4. In GuardDuty, generate sample findings. You get emails marked as samples, and nothing is changed.
 5. After two weeks of reviewing dry-run emails, set `dry_run = false` and apply.
 
-**Cost estimate, not measured:** GuardDuty and Security Hub each start with a 30-day free trial. The first CloudTrail copy of management events is free. After the trials, a quiet single account runs a few dollars a month, mostly Config, the KMS key, and GuardDuty. The budget alarm defaults to $10.
+**Cost estimate, not measured:** GuardDuty and Security Hub CSPM each start with a 30-day free trial. The first CloudTrail copy of management events is free. After the trials, a quiet single account runs a few dollars a month, mostly Config, the KMS key, and GuardDuty. The budget alarm defaults to $10.
 
 ## Run the tests yourself
 

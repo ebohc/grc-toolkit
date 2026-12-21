@@ -89,7 +89,7 @@ I found these myself. They are written down so they are not forgotten.
 
 ## Framework mapping
 
-| Control | ISO 27001:2022 | NIST CSF 2.0 | NIST SP 800-207 | CIS Controls v8 | SOC 2 |
+| Control | ISO 27001:2022 | NIST CSF 2.0 | NIST SP 800-207 | CIS Controls v8.1 | SOC 2 |
 |---|---|---|---|---|---|
 | Login required for every request | 8.5 Secure authentication | PR.AA-03 | Tenet 6: authentication enforced before access | 6.7 Centralize access control | CC6.1 |
 | Allow named users, deny the rest | 5.15 Access control, 8.3 Information access restriction | PR.AA-05 | Tenet 4: access set by policy | 6.8 Role-based access control | CC6.1, CC6.3 |

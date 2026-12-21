@@ -1,6 +1,6 @@
-> Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit), a broader collection of GRC artifacts.
->
-> # EU Regulatory Compliance Template
+# EU Regulatory Compliance Template
+
+**Author:** Victor Eboh, Team Lead, Security Analyst (GRC)
 
 A practical compliance reference mapping four major EU regulations 
 side by side, with analyst and auditor views for every requirement.
@@ -19,12 +19,12 @@ side by side, with analyst and auditor views for every requirement.
 |-----------|-----------|---------|
 | DORA | Financial entities and critical ICT providers | January 2025 |
 | EU AI Act | Providers and deployers of AI systems in the EU | High-risk rules: December 2027 (Annex III), August 2028 (Annex I) |
-| CSRD | Large EU companies and significant non-EU companies | 2024–2028 phased |
+| CSRD | EU companies with more than 1,000 employees and EUR 450 million turnover, plus large non-EU groups | Most first reports cover financial year 2027 |
 | NIS2 | Essential and important entities across 18 sectors | October 2024 |
 
 ---
 
-The AI Act dates changed in July 2026, when Regulation (EU) 2026/1744 moved the high-risk obligations back from August 2026. Transparency duties under Article 50 kept their August 2026 date.
+The AI Act dates changed in July 2026, when Regulation (EU) 2026/1744 moved the high-risk obligations back from August 2026. Transparency duties under Article 50 kept their August 2026 date. CSRD scope narrowed in March 2026, when the Omnibus I Directive (EU) 2026/470 came into force.
 
 ---
 
@@ -71,13 +71,13 @@ and more.
 
 **[Security Frameworks Master Template](../security-frameworks-master-template/)**  
 SOC 2, ISO 27001, NIST CSF, NIST 800-53, NIST RMF, PCI DSS, HIPAA, 
-CIS v8, and ITGC, with analyst and auditor views for every control.
+CIS v8.1, and ITGC, with analyst and auditor views for every control.
 
 **[SOC 2 Audit Prep Toolkit](../soc2-audit-prep/)**  
 Evidence tracker, gap assessment, and audit checklist.
 
 **[Vulnerability Management Program](../vulnerability-management-program/)**  
-Complete vulnerability management program with remediation decision tree.
+Register, SLAs, and a remediation decision tree.
 
 ---
 
@@ -87,11 +87,9 @@ Built from real GRC and regulatory practice. Review against the
 official regulation texts and tailor to your organisation's specific 
 scope before operational use. Regulations change, so check for updates.
 
+
 ---
 
-## About
+*Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit).*
 
-Built by a GRC practitioner with hands-on experience across security 
-frameworks, audit preparation, and regulatory compliance programs.
-
-📫 victor@eboh.ca
+Victor Eboh, Team Lead, Security Analyst (GRC) | [eboh.ca](https://eboh.ca)

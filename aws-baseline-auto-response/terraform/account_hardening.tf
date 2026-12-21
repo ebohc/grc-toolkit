@@ -1,6 +1,6 @@
-# Account-wide settings. Each one closes a gap Security Hub reports on a new account.
+# Account-wide settings. Each one closes a gap Security Hub CSPM reports on a new account.
 
-# Security Hub control IAM.7 and the CIS password controls. Only matters while
+# Security Hub CSPM control IAM.7 and the CIS password controls. Only matters while
 # IAM users exist. The target state is no IAM users, with people signing in
 # through IAM Identity Center.
 resource "aws_iam_account_password_policy" "strict" {

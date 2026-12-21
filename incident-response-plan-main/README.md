@@ -1,10 +1,8 @@
-> Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit), a broader collection of GRC artifacts.
->
-> # Incident Response Plan
+# Incident Response Plan
 
-A practical, ready-to-use incident response plan with templates for every 
-phase of the response lifecycle. Built on real GRC workflows, no expensive 
-software required.
+**Author:** Victor Eboh, Team Lead, Security Analyst (GRC)
+
+Incident response templates for every phase, from the first alert to the post-mortem, plus a ransomware tabletop you can run in two hours.
 
 ---
 
@@ -42,6 +40,8 @@ Formulas, dropdowns, and colour coding pre-loaded.
 | 5: Recovery | Restore from backup, validate operations, assess regulatory obligations |
 | 6: Post-incident review | Run post-mortem, track actions, update the plan |
 
+The six phases split NIST's single Containment, Eradication, and Recovery phase into three, because different people usually own each one. For the mapping to NIST SP 800-61 Rev. 3, see the [Incident Response Runbook](../incident-response-runbook).
+
 ---
 
 ## How to use the tabletop exercise
@@ -62,11 +62,9 @@ These templates are based on real GRC workflows and adapted for educational
 and portfolio use. Review and tailor to your organization's specific regulatory 
 requirements and risk appetite before operational use.
 
+
 ---
 
-## About
+*Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit).*
 
-Built by a GRC practitioner for GRC practitioners.
-Fork it, adapt it, use it.
-
-📫 victor@eboh.ca
+Victor Eboh, Team Lead, Security Analyst (GRC) | [eboh.ca](https://eboh.ca)

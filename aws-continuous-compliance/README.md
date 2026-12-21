@@ -90,6 +90,11 @@ CSF 2.0, and PCI DSS v4.0.1. This is a representative slice, not the
 full rule catalog, extend it with your own environment's applicable
 rules.
 
+The CIS column uses v3.0 at section level. AWS Security Hub CSPM (the
+service AWS called Security Hub until 2025) added CIS AWS Foundations
+v5.0.0 in October 2025. If you run v5.0.0, check each mapping against it
+before you rely on it.
+
 ### AWS Config managed rules
 
 | Config Rule | What It Checks | CIS AWS Foundations v3.0 | NIST CSF 2.0 | PCI DSS v4.0.1 |

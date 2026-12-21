@@ -15,7 +15,7 @@ My work in this folder is the selection, the domain structure, the framework map
 - [Mapping matrix](./mappings/policy-framework-mapping.md)
 - [Mapping matrix (Excel)](./mappings/policy-framework-mapping.xlsx)
 
-Frameworks: NIST SP 800-53 Rev. 5, NIST CSF 2.0, ISO/IEC 27001:2022, CIS Controls v8, PCI DSS v4.0.1, and HIPAA.
+Frameworks: NIST SP 800-53 Rev. 5, NIST CSF 2.0, ISO/IEC 27001:2022, CIS Controls v8.1, PCI DSS v4.0.1, and HIPAA.
 
 ## How to adopt a template set without failing the audit
 

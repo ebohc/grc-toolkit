@@ -1,9 +1,8 @@
-> Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit), a broader collection of GRC artifacts.
->
->
-> # CPCSC Compliance Template
+# CPCSC Compliance Template
 
-A practical, opinionated template for implementing the **Canadian Program for Cyber Security Certification (CPCSC)** - built from an analyst and auditor perspective.
+**Author:** Victor Eboh, Team Lead, Security Analyst (GRC)
+
+A practical, opinionated template for implementing the **Canadian Program for Cyber Security Certification (CPCSC)**, written from both the analyst's and the assessor's side.
 
 Straight to the point. What's required, what evidence to keep, what an assessor will ask for. No filler.
 
@@ -13,14 +12,14 @@ Straight to the point. What's required, what evidence to keep, what an assessor 
 
 ## What is CPCSC?
 
-Canada's mandatory cybersecurity certification for defence suppliers. It's built on **ITSP.10.171** - Canada's adaptation of NIST SP 800-171 Revision 3 - and is managed by Public Services and Procurement Canada (PSPC).
+Canada's mandatory cybersecurity certification for defence suppliers. It's built on **ITSP.10.171**, Canada's adaptation of NIST SP 800-171 Revision 3, and is managed by Public Services and Procurement Canada (PSPC).
 
 Three certification levels:
 
 | Level | Who | Requirement | Assessment |
 |---|---|---|---|
 | **Level 1** | Suppliers handling Federal Contractual Information (FCI) | 13 controls from ITSP.10.171 | Annual self-assessment via Canada Buys |
-| **Level 2** | Suppliers handling Controlled Information / Protected B | 98 controls across 17 ITSP.10.171 families | Third-party assessment by SCC-accredited Certification Body |
+| **Level 2** | Suppliers handling specified information (called controlled information before the October 2025 release of ITSP.10.171) | 98 controls across 17 ITSP.10.171 families | Third-party assessment by SCC-accredited Certification Body |
 | **Level 3** | Highest-sensitivity contracts (e.g. NORAD Modernisation) | Enhanced controls beyond Level 2 | Assessment by Department of National Defence |
 
 **Level 1 opened to suppliers on April 1, 2026 and started appearing in select defence contracts in summer 2026.** Level 2 is due in select contracts from spring 2027. The level you need is stated in each RFP.
@@ -40,17 +39,17 @@ Three certification levels:
 
 The workbook has six tabs. Each one is designed to be usable as a standalone artefact you can hand to a stakeholder without explaining.
 
-**1. Overview** - Plain-English summary of what CPCSC is, who it applies to, the three certification levels, and the implementation timeline through 2027.
+**1. Overview:** Plain-English summary of what CPCSC is, who it applies to, the three certification levels, and the implementation timeline through 2027.
 
-**2. ITSP.10.171 Controls** - All 17 control families. For each family: what it covers, what to implement, evidence to maintain (analyst view), evidence an assessor will request (auditor view), what a pass looks like, and the common failures that cause findings.
+**2. ITSP.10.171 Controls:** All 17 control families. For each family: what it covers, what to implement, evidence to maintain (analyst view), evidence an assessor will request (auditor view), what a pass looks like, and the common failures that cause findings.
 
-**3. Level 1 Checklist** - The basic controls required for Level 1 self-assessment. For each: the self-assessment question, the evidence to retain internally, an owner, target date, and status column ready to track.
+**3. Level 1 Checklist:** The basic controls required for Level 1 self-assessment. For each: the self-assessment question, the evidence to retain internally, an owner, target date, and status column ready to track.
 
-**4. Gap Assessment** - Current state vs required state by control family. Includes remediation owner, priority, target date, and a RAG status column. Pre-populated with a realistic example so you can see how a filled-in row should read.
+**4. Gap Assessment:** Current state vs required state by control family. Includes remediation owner, priority, target date, and a RAG status column. Pre-populated with a realistic example so you can see how a filled-in row should read.
 
-**5. CPCSC vs CMMC** - Side-by-side comparison of Canada's CPCSC and the US CMMC. Critical if your organisation works cross-border. Covers governing bodies, control counts, assessment structures, and mutual-recognition status (there isn't one).
+**5. CPCSC vs CMMC:** Side-by-side comparison of Canada's CPCSC and the US CMMC. Critical if your organisation works cross-border. Covers governing bodies, control counts, assessment structures, and mutual-recognition status (there isn't one).
 
-**6. Glossary** - Plain-English definitions for every CPCSC term, acronym, and document reference used in the workbook.
+**6. Glossary:** Plain-English definitions for every CPCSC term, acronym, and document reference used in the workbook.
 
 ---
 
@@ -67,18 +66,6 @@ Start with the Overview tab. Use CPCSC vs CMMC to scope cross-border impact. Use
 
 ---
 
-## About the author
-
-Built by **Victor Eboh** - Team Lead, Security Analyst (GRC). Seven years building security programmes that hold up under audit: SOC 2 Type II and ISO 27001 from zero to clean opinion, PCI-DSS across Requirements 1–12 and A1–A3, NIST CSF 2.0, and a TPRM programme covering 200+ vendors.
-
-**Certifications:** CISM · CRISC · CompTIA CySA+ · ISO 27001 Lead Implementer
-
-- GitHub: [github.com/ebohc](https://github.com/ebohc)
-
-Open to collaborations - especially with Canadian defence suppliers working toward Level 1 or Level 2.
-
----
-
 ## Disclaimer
 
 This template is a practitioner's guide, not a legal or regulatory opinion. It reflects ITSP.10.171 requirements as understood at the time of publication. CPCSC is a live programme and its scope, timelines, and assessment guidance continue to evolve. Always confirm current requirements against the official CCCS and PSPC publications before certifying.
@@ -87,6 +74,10 @@ This template is a practitioner's guide, not a legal or regulatory opinion. It r
 
 Free to download, fork, adapt, and share. Attribution appreciated but not required.
 
+*v1.3, updated December 2026*
+
 ---
 
-*v1.2, updated December 2026*
+*Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit).*
+
+Victor Eboh, Team Lead, Security Analyst (GRC) | [eboh.ca](https://eboh.ca)

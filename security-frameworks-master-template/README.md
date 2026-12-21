@@ -1,7 +1,6 @@
-> Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit), a broader collection of GRC artifacts.
->
->
-> # Security Frameworks Master Template
+# Security Frameworks Master Template
+
+**Author:** Victor Eboh, Team Lead, Security Analyst (GRC)
 
 A single reference workbook mapping 9 major security frameworks 
 side by side, from two perspectives: the analyst who implements 
@@ -25,8 +24,8 @@ controls and the auditor who certifies them.
 | NIST SP 800-53 Rev 5 | Security and privacy controls for federal systems |
 | NIST RMF | Prepare, Categorize, Select, Implement, Assess, Authorize, Monitor |
 | PCI DSS v4.0.1 | Payment card data security across 12 requirements |
-| HIPAA Security Rule | Administrative, physical, and technical safeguards for ePHI |
-| CIS Controls v8 | 18 prioritised security controls across IG1/IG2/IG3 |
+| HIPAA Security Rule | Administrative, physical, and technical safeguards for ePHI. HHS has pushed its proposed overhaul to July 2027 at the earliest, so the current rule applies |
+| CIS Controls v8.1 | 18 prioritised security controls across IG1/IG2/IG3 |
 | ITGC | Access, change management, operations, and system development |
 
 ---
@@ -75,7 +74,7 @@ in the workbook is explained here.
 Evidence tracker, gap assessment, control testing log, and audit checklist.
 
 **[Vulnerability Management Program](../vulnerability-management-program/)**  
-Complete vulnerability management program with remediation decision tree.
+Register, SLAs, and a remediation decision tree.
 
 **[AWS SOC 2 Evidence Collection](../aws-soc2-evidence-collection/)**  
 How to use CloudTrail and Config to automatically collect audit evidence.
@@ -88,11 +87,9 @@ This template is built from real GRC practice and adapted for
 educational and portfolio use. Review and tailor to your 
 organization's specific scope before operational use.
 
+
 ---
 
-## About
+*Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit).*
 
-Built by a GRC practitioner with hands-on experience across 
-SOC 2, ISO 27001, PCI DSS, and vulnerability management programs.
-
-📫 victor@eboh.ca
+Victor Eboh, Team Lead, Security Analyst (GRC) | [eboh.ca](https://eboh.ca)

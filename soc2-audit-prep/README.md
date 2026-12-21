@@ -1,9 +1,8 @@
-> Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit), a broader collection of GRC artifacts.
->
-> # SOC 2 Audit Prep
+# SOC 2 Audit Prep
 
-A comprehensive SOC 2 Type II audit preparation toolkit built on real GRC 
-workflows. Everything you need to go from gap assessment to clean opinion.
+**Author:** Victor Eboh, Team Lead, Security Analyst (GRC)
+
+Templates for a SOC 2 Type II audit, from the gap assessment 90 days before fieldwork to the last auditor request.
 
 ---
 
@@ -11,8 +10,7 @@ workflows. Everything you need to go from gap assessment to clean opinion.
 
 **[SOC 2 Audit Prep Templates (Excel)](./SOC2_Audit_Prep_Templates.xlsx)**
 
-Six tabs covering every stage of audit preparation.
-Dropdowns, conditional formatting, and formulas pre-loaded.
+Six tabs, with dropdowns, conditional formatting, and formulas already set up.
 
 ---
 
@@ -52,7 +50,7 @@ fieldwork starts. Run the Control Testing Log internally.
 
 **During fieldwork**
 Use the PBC Request Tracker to manage every auditor request.
-Respond within 48 hours. Never miss a deadline.
+Respond within 48 hours. Late answers are the first thing an auditor notices about a team.
 
 **After fieldwork**
 Update the Gap Assessment with any new findings.
@@ -66,11 +64,9 @@ These templates are based on real SOC 2 audit workflows and adapted for
 educational and portfolio use. Review and tailor to your specific audit 
 scope, system boundaries, and auditor requirements before operational use.
 
+
 ---
 
-## About
+*Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit).*
 
-Built by a GRC practitioner who has led SOC 2 Type II audits to clean opinions.
-Fork it, adapt it, use it.
-
-📫 victor@eboh.ca
+Victor Eboh, Team Lead, Security Analyst (GRC) | [eboh.ca](https://eboh.ca)

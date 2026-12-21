@@ -1,5 +1,5 @@
 variable "region" {
-  description = "Home region for the baseline. GuardDuty and Security Hub are regional, so repeat per region you use."
+  description = "Home region for the baseline. GuardDuty and Security Hub CSPM are regional, so repeat per region you use."
   type        = string
   default     = "ca-central-1"
 }

@@ -1,10 +1,8 @@
-> Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit), a broader collection of GRC artifacts.
->
->
-> # Vendor Risk Assessment Framework
+# Vendor Risk Assessment Framework
 
-A practical, ready-to-use framework for scoring and managing third-party vendor risk.
-Built on real GRC workflows, no expensive software required.
+**Author:** Victor Eboh, Team Lead, Security Analyst (GRC)
+
+A scoring model for third-party risk. Four weighted factors give each vendor a High, Medium, or Low rating, and the rating sets how often you review it.
 
 ---
 
@@ -54,7 +52,7 @@ The Excel file has four tabs:
 
 - **Vendor Risk Register**: live register with auto-calculated scores and portfolio summary
 - **Scoring Guide**: complete 1–2–3 reference for every factor
-- **Sample: Amazon AWS**: fully worked real-world assessment
+- **Sample - Amazon AWS**: a fully worked assessment of a real vendor from public information
 - **Blank Template**: 30 rows ready for your own vendors
 
 ---
@@ -65,9 +63,9 @@ This repository contains sample assessments for educational and portfolio purpos
 Where real-world vendors are referenced, assessments are based entirely on publicly
 available information. No proprietary or confidential data is included.
 
+
 ---
 
-## About
+*Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit).*
 
-Built by a GRC practitioner for GRC practitioners.
-If you find this useful, feel free to fork it, adapt it, or share it with your team.
+Victor Eboh, Team Lead, Security Analyst (GRC) | [eboh.ca](https://eboh.ca)

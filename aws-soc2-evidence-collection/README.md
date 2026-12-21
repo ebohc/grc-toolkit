@@ -1,5 +1,7 @@
 # AWS SOC 2 Evidence Collection
 
+**Author:** Victor Eboh, Team Lead, Security Analyst (GRC)
+
 How to use AWS CloudTrail and AWS Config to automatically collect
 SOC 2 audit evidence, continuously, accurately, and in a format
 your auditor will accept.
@@ -8,9 +10,9 @@ your auditor will accept.
 
 ## What this covers
 
-Most SOC 2 teams spend weeks manually collecting evidence before
-every audit. If your infrastructure runs on AWS, two native services
-eliminate most of that work: CloudTrail and AWS Config.
+Collecting evidence by hand before every audit takes weeks. If your
+infrastructure runs on AWS, two native services remove most of that
+work: CloudTrail and AWS Config.
 
 This guide walks through exactly how to set them up, what to look
 for, and how to export evidence for your auditor. For a worked example
@@ -64,6 +66,11 @@ with console screenshots, see the
 - [ ] Export CloudTrail ConsoleLogin events for full audit period
 - [ ] Export Config compliance history for full audit period
 
+Start the trail before the audit period starts. CloudTrail's event history
+keeps only 90 days. Older events exist only if a trail was already writing
+them to S3, and an auditor testing a 12-month Type II period will ask for
+all twelve months.
+
 ---
 
 ## Related resources
@@ -78,11 +85,9 @@ testing log, PBC tracker, and audit checklist.
 
 Examples are based on a demo AWS environment and adapted for educational use.
 
+
 ---
 
-## About
+*Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit).*
 
-Built by a GRC practitioner who has led SOC 2 Type II audits
-to clean opinions on AWS infrastructure.
-
-📫 victor@eboh.ca
+Victor Eboh, Team Lead, Security Analyst (GRC) | [eboh.ca](https://eboh.ca)

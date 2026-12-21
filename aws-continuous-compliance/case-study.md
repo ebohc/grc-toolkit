@@ -53,7 +53,10 @@ because it does something genuinely useful: it lists every framework
 this single rule maps to, directly in the console, with no extra work.
 NIST SP 800-53r5, CIS v8.0, CIS v7.1, ACSC-ISM, ISO/IEC 27001:2013 Annex
 A, PCI-DSS v4.0, and CIS AWS Benchmark v1.4, all from one rule
-evaluation. That's AWS's own tooling confirming the same principle this
+evaluation. (Those labels are AWS's. Several are
+older versions: ISO 27001:2013 certificates expired in October 2025 and
+PCI DSS v4.0.1 replaced v4.0, so map to the current versions in your own
+records.) That's AWS's own tooling confirming the same principle this
 repo's [crosswalk](../crosswalk) argues from a documentation
 standpoint: one control, several frameworks satisfied at once. The
 three Parameters (CloudWatch log group ARN, S3 bucket name, SNS topic

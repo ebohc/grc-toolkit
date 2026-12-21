@@ -69,7 +69,7 @@ I found these myself. They are written down so they are not forgotten.
 
 ## Framework mapping
 
-| Control | ISO 27001:2022 | NIST CSF 2.0 | CIS Controls v8 | SOC 2 |
+| Control | ISO 27001:2022 | NIST CSF 2.0 | CIS Controls v8.1 | SOC 2 |
 |---|---|---|---|---|
 | SPF, DKIM, DMARC on reject | 5.14 Information transfer | PR.DS-02 | 9.5 Implement DMARC | CC6.7 |
 | HTTPS and DNSSEC | 8.24 Use of cryptography | PR.DS-02 | 3.10 Encrypt sensitive data in transit | CC6.7 |

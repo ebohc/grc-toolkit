@@ -46,7 +46,7 @@ Company examples use a fictional business called Meridian Retail Co. unless the 
 - [Incident Response Plan Templates](./incident-response-plan-main): severity matrix, responsibility chart, and a tabletop exercise
 
 **Cloud and engineering**
-- [AWS Baseline and Automatic Threat Response](./aws-baseline-auto-response): Security Hub benchmarks, CloudTrail, and a GuardDuty-triggered function that isolates instances and disables stolen keys
+- [AWS Baseline and Automatic Threat Response](./aws-baseline-auto-response): Security Hub CSPM benchmarks, CloudTrail, and a GuardDuty-triggered function that isolates instances and disables stolen keys
 - [AWS Continuous Compliance](./aws-continuous-compliance): Config and GuardDuty routed to one channel, with Terraform
 - [IAM Access Analyzer](./iam-access-analyzer): finding unintended outside access, with a live case study
 - [SDLC Risk Governance](./sdlc-risk-governance): security gates at each stage, with runnable scan scripts

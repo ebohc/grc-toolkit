@@ -1,5 +1,6 @@
-# Detection: GuardDuty finds threats, Security Hub scores the account against
-# two benchmarks and collects every finding in one place.
+# Detection: GuardDuty finds threats. Security Hub CSPM (the posture service AWS
+# called Security Hub until 2025) scores the account against two benchmarks and
+# collects every finding in one place. AWS's newer Security Hub builds on it.
 
 resource "aws_guardduty_detector" "main" {
   #checkov:skip=CKV2_AWS_3:Single account, no AWS Organization. Multi-account rollout is listed in findings.
@@ -21,6 +22,6 @@ resource "aws_securityhub_standards_subscription" "fsbp" {
 }
 
 resource "aws_securityhub_standards_subscription" "cis" {
-  standards_arn = "arn:${local.partition}:securityhub:${local.region}::standards/cis-aws-foundations-benchmark/v/3.0.0"
+  standards_arn = "arn:${local.partition}:securityhub:${local.region}::standards/cis-aws-foundations-benchmark/v/5.0.0"
   depends_on    = [aws_securityhub_account.main]
 }

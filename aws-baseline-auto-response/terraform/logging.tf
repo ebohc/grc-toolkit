@@ -286,7 +286,7 @@ resource "aws_cloudwatch_metric_alarm" "root_usage" {
   alarm_actions       = [aws_sns_topic.alerts.arn]
 }
 
-# AWS Config records resource changes. Security Hub needs it for most controls.
+# AWS Config records resource changes. Security Hub CSPM needs it for most controls.
 data "aws_iam_policy_document" "config_assume" {
   statement {
     actions = ["sts:AssumeRole"]

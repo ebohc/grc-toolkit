@@ -86,12 +86,12 @@ run "both_benchmarks_are_subscribed" {
   command = plan
 
   assert {
-    condition     = endswith(aws_securityhub_standards_subscription.cis.standards_arn, "cis-aws-foundations-benchmark/v/3.0.0")
-    error_message = "Security Hub must run CIS AWS Foundations v3.0.0."
+    condition     = endswith(aws_securityhub_standards_subscription.cis.standards_arn, "cis-aws-foundations-benchmark/v/5.0.0")
+    error_message = "Security Hub CSPM must run CIS AWS Foundations v5.0.0."
   }
   assert {
     condition     = endswith(aws_securityhub_standards_subscription.fsbp.standards_arn, "aws-foundational-security-best-practices/v/1.0.0")
-    error_message = "Security Hub must run AWS Foundational Security Best Practices."
+    error_message = "Security Hub CSPM must run AWS Foundational Security Best Practices."
   }
   assert {
     condition     = aws_guardduty_detector.main.enable
