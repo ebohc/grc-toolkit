@@ -15,6 +15,12 @@ This is real work on a live domain, not a fictional company. On 20 December 2026
 
 Small setup, same risks as a company domain: someone sends email as you, someone takes over the site, or someone gets a certificate for your name.
 
+## The records
+
+The full DNS zone. Every record has a job, and nothing is left over from testing. The warning icon on the CAA row is covered under findings.
+
+![Cloudflare DNS records for eboh.ca](screenshots/01-cloudflare-dns-records.png)
+
 ## Threats and the control for each
 
 | Threat | Control | Status |
@@ -22,11 +28,21 @@ Small setup, same risks as a company domain: someone sends email as you, someone
 | Someone sends email pretending to be victor@eboh.ca | SPF limited to iCloud, DKIM signing, DMARC set to reject | Live |
 | Someone points eboh.ca at their own GitHub site if my repository is ever removed | Domain verified on my GitHub account | Live |
 | A certificate authority issues a certificate for eboh.ca to someone else | CAA record naming the allowed authorities | Live, with a caveat below |
-| Someone forges DNS answers for eboh.ca | DNSSEC signing | Signed, waiting for the .ca registry to publish the DS record |
+| Someone forges DNS answers for eboh.ca | DNSSEC signing | Live. DS record published at the .ca registry, answers validate |
 | A third-party script on the site is compromised or a page is injected with content | Content Security Policy allowing only the site, Google Fonts, and Cloudflare analytics | Live |
-| Traffic is read or changed in transit | HTTPS with a Let's Encrypt certificate | Live. Enforce HTTPS waits on GitHub's DNS check |
+| Traffic is read or changed in transit | HTTPS with a Let's Encrypt certificate, plain HTTP redirected | Live |
 | I lose access to GitHub if the domain or iCloud fails | A second verified email on a different provider as backup | Live |
 | The domain expires and someone else registers it | Auto-renew at the registrar | Owner action |
+
+## Proof from outside
+
+The dashboard shows what I configured. This shows what the internet sees. Every answer below came from a public resolver and passed DNSSEC validation.
+
+![Live DNS checks with DNSSEC validation](screenshots/02-live-dns-checks.png)
+
+GitHub confirms the domain and forces HTTPS:
+
+![GitHub Pages DNS check successful and Enforce HTTPS on](screenshots/03-github-pages-dns-check-and-https.png)
 
 ## Judgment calls worth explaining
 
@@ -49,7 +65,7 @@ I found these myself. They are written down so they are not forgotten.
 1. **CAA is wider than intended.** I set CAA to allow only Let's Encrypt. Cloudflare then added its own certificate partners (Google Trust Services, DigiCert, Sectigo, SSL.com) because its automatic certificates are switched on. The record still blocks every other authority, but it is not "Let's Encrypt only". To tighten it, switch off Cloudflare's automatic certificates, which are unused while the proxy is off.
 2. **No DMARC reports yet.** The policy rejects spoofed mail, but nobody receives reports on what was rejected. Adding a report address (`rua=`) shows who is trying to send as the domain.
 3. **No HTTP security headers.** GitHub Pages does not allow custom headers. The Content Security Policy is set inside the page instead, which works for scripts and styles but cannot block the site being framed by another site. Moving hosting behind Cloudflare would fix this.
-4. **Two items waiting on others.** DNSSEC needs the .ca registry to publish the DS record. Enforce HTTPS needs GitHub's DNS check to finish.
+4. **Two controls took most of a day to finish.** The .ca registry published the DNSSEC DS record and GitHub's DNS check passed several hours after setup. Until then, DNS answers were signed but not validated, and the site served HTTPS without forcing it. Both are now live. In a company change plan, list items that depend on a third party's timing separately so nobody marks the change complete early.
 
 ## Framework mapping
 
@@ -73,7 +89,9 @@ dig +short _dmarc.eboh.ca TXT                 # v=DMARC1; p=reject; sp=reject; .
 dig +short sig1._domainkey.eboh.ca CNAME      # iCloud DKIM key
 dig +short eboh.ca CAA                        # allowed certificate authorities
 dig +short eboh.ca DNSKEY                     # DNSSEC signing keys
-dig +short eboh.ca DS                         # empty until the registry publishes it
+dig +short eboh.ca DS                         # DS record at the .ca registry
+dig eboh.ca A | grep flags                    # look for 'ad': the answer validated
+curl -sI http://eboh.ca | grep -i location    # redirects to https://eboh.ca/
 curl -s https://eboh.ca | grep -o 'Content-Security-Policy'
 ```
 
@@ -86,6 +104,8 @@ No terminal? Use dns.google and type the same names.
 | Time from domain purchase to working site and email | Same day |
 | Spoofed email policy | Reject, from the first hour |
 | Test email from the new address | Delivered to inbox |
+| DNS answers validated by DNSSEC | 6 of 6 record types checked |
+| Plain HTTP requests | Redirected to HTTPS (301) |
 | Third-party scripts on the site | One (privacy-first analytics), allowed by name |
 | Cost | Domain registration only. Every other service used here is free or already paid for |
 

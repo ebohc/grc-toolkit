@@ -1,0 +1,8 @@
+# DNS filtering test, 2026-12-21 01:06 UTC
+# Filtering resolver: Cloudflare Gateway DoH endpoint for location home-lab (ID withheld)
+# Baseline resolver: https://cloudflare-dns.com/dns-query (no filtering)
+DOMAIN                       FILTERED             BASELINE            
+malware.testcategory.com     0.0.0.0              104.18.4.35         
+phishing.testcategory.com    0.0.0.0              104.18.5.35         
+cryptomining.testcategory.com 0.0.0.0              104.18.5.35         
+eboh.ca                      185.199.108.153      185.199.108.153     

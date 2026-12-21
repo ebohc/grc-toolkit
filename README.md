@@ -18,7 +18,8 @@ Company examples use a fictional business called Meridian Retail Co. unless the 
 | [Identity and Access Governance](./identity-access-governance) | Who has access, and does it go away when they leave? |
 | [Canadian Privacy Program](./canadian-privacy-program) | Do we report this breach under PIPEDA or Quebec Law 25, and to whom? |
 | [AWS Continuous Compliance case study](./aws-continuous-compliance/case-study.md) | Can you show a real gap found, fixed, and re-tested? |
-| [Domain and Email Security case study](./domain-email-security-case-study) | Live: SPF, DKIM, DMARC on reject, DNSSEC, CAA, and a content security policy on eboh.ca, with commands to check each one |
+| [Domain and Email Security case study](./domain-email-security-case-study) | Can anyone send email as us, or take over our domain? Live on eboh.ca, with screenshots and commands to check |
+| [Zero Trust Lab case study](./zero-trust-lab) | Can a private app stay private without a VPN? Live login protection and DNS filtering, with the failures shown |
 
 ## Everything else, by area
 
