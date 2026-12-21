@@ -76,6 +76,10 @@ Cloudflare publishes test domains that are always classed as malware, phishing, 
 
 The raw output is in [dns-filter-test.txt](dns-filter-test.txt).
 
+Gateway's log recorded each lookup with the policy that blocked it:
+
+![Gateway DNS log: three test domains blocked by policy, eboh.ca allowed](screenshots/10-gateway-dns-log-blocks.png)
+
 ## What a reviewer would flag
 
 I found these myself. They are written down so they are not forgotten.
@@ -84,7 +88,7 @@ I found these myself. They are written down so they are not forgotten.
 2. **Two denied logins with no confirmed cause.** Covered above. In a company, this becomes a support ticket and a change review, not a shrug.
 3. **The DNS resolver is open to anyone with the address.** The secure DNS address is unique to my account but not tied to a user or device. Anyone who learns it gets my filtering and fills my logs. A company would add the Cloudflare One client on managed devices so every query is tied to a person.
 4. **No device uses the filter yet.** The test proves the policy works. Coverage is zero until a router or device points at the resolver. A control that works but protects nothing is a finding in an audit.
-5. **Logs lag.** The DNS blocks did not appear in the Gateway log right away, even with logging on. During an incident, minutes matter. Teams should know their log delay before they need it.
+5. **Logs lag, and the summary lags more.** The DNS blocks were missing from the Gateway log for several minutes after the test, even with logging on. When they arrived, the log table showed all seven lookups while the summary counters above it still read zero. During an incident, a responder who trusts the counters would think nothing was blocked. Know your log delay before you need it, and read the rows, not the totals.
 6. **Login page shows an old name.** The Access login page still showed an earlier team name after I renamed the team. Cosmetic, but users trained to check the address bar would notice and might report it as phishing.
 
 ## Framework mapping
@@ -104,7 +108,7 @@ I found these myself. They are written down so they are not forgotten.
 |---|---|
 | Ways to reach the app without logging in | 0 (workers.dev off, app returns 403 without the Access header) |
 | Login methods allowed | 1 (email code, no passwords) |
-| Test domains blocked | 3 of 3 (malware, phishing, cryptomining) |
+| Test domains blocked | 3 of 3 (malware, phishing, cryptomining), each logged with the blocking policy |
 | Normal domains broken by the filter | 0 of 1 tested |
 | Cost | $0 on the Cloudflare Zero Trust free plan |
 | Time to build | One evening |
