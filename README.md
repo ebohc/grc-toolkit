@@ -4,7 +4,7 @@ How I build, run, and report on a security compliance program. Each folder answe
 
 Company examples use a fictional business called Meridian Retail Co. unless the page says otherwise. No client or employer data appears in this repository.
 
-## Start here: ten projects
+## Start here
 
 | Project | Question it answers |
 |---|---|
@@ -18,6 +18,7 @@ Company examples use a fictional business called Meridian Retail Co. unless the 
 | [Identity and Access Governance](./identity-access-governance) | Who has access, and does it go away when they leave? |
 | [Canadian Privacy Program](./canadian-privacy-program) | Do we report this breach under PIPEDA or Quebec Law 25, and to whom? |
 | [AWS Continuous Compliance case study](./aws-continuous-compliance/case-study.md) | Can you show a real gap found, fixed, and re-tested? |
+| [Domain and Email Security case study](./domain-email-security-case-study) | Live: SPF, DKIM, DMARC on reject, DNSSEC, CAA, and a content security policy on eboh.ca, with commands to check each one |
 
 ## Everything else, by area
 
