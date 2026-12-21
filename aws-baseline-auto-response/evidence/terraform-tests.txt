@@ -1,0 +1,7 @@
+  run "trail_covers_every_region_and_can_be_verified"... pass
+  run "log_bucket_is_private_versioned_and_encrypted"... pass
+  run "account_wide_guardrails_are_on"... pass
+  run "both_benchmarks_are_subscribed"... pass
+  run "response_starts_in_dry_run"... pass
+  run "switching_off_dry_run_is_explicit"... pass
+Success! 6 passed, 0 failed.

@@ -1,0 +1,12 @@
+region      = "ca-central-1"
+alert_email = "security@example.com"
+
+security_contact = {
+  name  = "Security Team"
+  title = "Security Lead"
+  email = "security@example.com"
+  phone = "+1-555-0100"
+}
+
+# Keep true until two weeks of dry-run alerts have been reviewed.
+dry_run = true

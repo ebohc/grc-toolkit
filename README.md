@@ -20,6 +20,7 @@ Company examples use a fictional business called Meridian Retail Co. unless the 
 | [AWS Continuous Compliance case study](./aws-continuous-compliance/case-study.md) | Can you show a real gap found, fixed, and re-tested? |
 | [Domain and Email Security case study](./domain-email-security-case-study) | Can anyone send email as us, or take over our domain? Live on eboh.ca, with screenshots and commands to check |
 | [Zero Trust Lab case study](./zero-trust-lab) | Can a private app stay private without a VPN? Live login protection and DNS filtering, with the failures shown |
+| [AWS Baseline and Automatic Threat Response](./aws-baseline-auto-response) | When GuardDuty fires at 2 a.m., what happens before anyone wakes up? Terraform plus a tested containment function |
 
 ## Everything else, by area
 
@@ -45,6 +46,7 @@ Company examples use a fictional business called Meridian Retail Co. unless the 
 - [Incident Response Plan Templates](./incident-response-plan-main): severity matrix, responsibility chart, and a tabletop exercise
 
 **Cloud and engineering**
+- [AWS Baseline and Automatic Threat Response](./aws-baseline-auto-response): Security Hub benchmarks, CloudTrail, and a GuardDuty-triggered function that isolates instances and disables stolen keys
 - [AWS Continuous Compliance](./aws-continuous-compliance): Config and GuardDuty routed to one channel, with Terraform
 - [IAM Access Analyzer](./iam-access-analyzer): finding unintended outside access, with a live case study
 - [SDLC Risk Governance](./sdlc-risk-governance): security gates at each stage, with runnable scan scripts

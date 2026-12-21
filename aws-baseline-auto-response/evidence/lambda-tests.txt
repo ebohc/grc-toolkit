@@ -1,0 +1,10 @@
+test_high_severity_instance_is_isolated_not_stopped PASSED
+test_second_event_changes_nothing PASSED
+test_isolation_group_is_reused_in_same_vpc PASSED
+test_dry_run_reports_but_changes_nothing PASSED
+test_below_threshold_only_alerts PASSED
+test_sample_findings_do_not_trigger_action PASSED
+test_unlisted_finding_type_only_alerts PASSED
+test_compromised_user_key_is_deactivated_not_deleted PASSED
+test_role_credentials_are_left_for_a_person PASSED
+============================== 9 passed in 8.99s ===============================

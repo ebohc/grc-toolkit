@@ -1,0 +1,13 @@
+Passed checks: 141, Failed checks: 0, Skipped checks: 11
+Skipped, each with a written reason in the code:
+  CKV_AWS_9    aws_iam_account_password_policy.strict
+  CKV_AWS_252  aws_cloudtrail.main
+  CKV_AWS_111  aws_iam_policy_document.logs_key
+  CKV_AWS_356  aws_iam_policy_document.logs_key
+  CKV_AWS_109  aws_iam_policy_document.logs_key
+  CKV_AWS_117  aws_lambda_function.quarantine
+  CKV_AWS_272  aws_lambda_function.quarantine
+  CKV2_AWS_62  aws_s3_bucket.logs
+  CKV_AWS_18   aws_s3_bucket.logs
+  CKV2_AWS_3   aws_guardduty_detector.main
+  CKV_AWS_144  aws_s3_bucket.logs
