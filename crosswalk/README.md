@@ -41,17 +41,17 @@ The risk in treating them as fully interchangeable is the opposite failure: assu
 
 | Domain | SOC 2 (Trust Services Criteria) | ISO 27001:2022 (Annex A) | PCI DSS v4.0.1 | Alignment |
 |---|---|---|---|---|
-| Access Control (Logical) | CC6.1, CC6.2, CC6.3 | A.5.15, A.5.16, A.5.18, A.8.2, A.8.3 | Req. 7, Req. 8 | Strong overlap; PCI most prescriptive |
+| Access Control (Logical) | CC6.1, CC6.2, CC6.3 | A.5.15, A.5.16, A.5.18, A.8.2, A.8.3 | Req. 7, Req. 8 | Strong overlap. PCI most prescriptive |
 | Privileged Access | CC6.3 | A.8.2 | Req. 7.2, Req. 8.2 | Strong overlap |
-| Encryption / Cryptography | CC6.1, CC6.7 | A.8.24 | Req. 3, Req. 4 | Intent aligned; PCI mandates specific technical detail |
-| Vulnerability Management | CC7.1 | A.8.8 | Req. 6, Req. 11.3 | Intent aligned; PCI mandates scan cadence and remediation SLA |
+| Encryption / Cryptography | CC6.1, CC6.7 | A.8.24 | Req. 3, Req. 4 | Intent aligned. PCI mandates specific technical detail |
+| Vulnerability Management | CC7.1 | A.8.8 | Req. 6, Req. 11.3 | Intent aligned. PCI mandates scan cadence and remediation SLA |
 | Logging & Monitoring | CC7.2 | A.8.15, A.8.16 | Req. 10 | PCI most prescriptive (retention, review frequency) |
 | Incident Response | CC7.3, CC7.4 | A.5.24, A.5.25, A.5.26, A.5.27 | Req. 12.10 | Near-identical intent across all three |
-| Change Management | CC8.1 | A.8.32 | Req. 6.5 | Strong overlap; PCI adds CDE-specific documentation |
+| Change Management | CC8.1 | A.8.32 | Req. 6.5 | Strong overlap. PCI adds CDE-specific documentation |
 | Vendor / Third-Party Risk | CC9.2 | A.5.19, A.5.20, A.5.21, A.5.22 | Req. 12.8, Req. 12.9 | PCI adds a requirement the others don't have (see Section 5) |
-| Physical Security | CC6.4 | A.7.1 – A.7.14 | Req. 9 | PCI is CDE-scoped only; ISO/SOC 2 are enterprise-wide |
+| Physical Security | CC6.4 | A.7.1 – A.7.14 | Req. 9 | PCI is CDE-scoped only. ISO/SOC 2 are enterprise-wide |
 | Risk Assessment | CC3.1 – CC3.4 | Clause 6.1.2, A.5.7 | Req. 12.3 | See the [PCI DSS TRA template](../pci-dss-tra) for the PCI-specific mechanism |
-| Security Awareness Training | CC1.4 | A.6.3 | Req. 12.6 | Strong overlap; PCI requires role-specific and annual cadence |
+| Security Awareness Training | CC1.4 | A.6.3 | Req. 12.6 | Strong overlap. PCI requires role-specific and annual cadence |
 
 ---
 
@@ -64,7 +64,7 @@ The risk in treating them as fully interchangeable is the opposite failure: assu
 
 **PCI DSS v4.0.1:** Req. 7 (restrict access by business need to know), Req. 8 (identify users and authenticate access)
 
-All three require least-privilege provisioning and periodic access review. The meaningful divergence is authentication strength: PCI DSS v4.0.1 mandates MFA for **all non-console** access into the CDE, including from inside the corporate network, a change from v3.2.1, where MFA covered remote access and administrators' non-console access. The v4.0.1 rule (8.4.2) covers all non-console access, with an exception for accounts that use only phishing-resistant authentication. SOC 2 and ISO 27001 leave MFA scope to the entity's own risk assessment. A control built to PCI's bar satisfies the other two; the reverse is not guaranteed.
+All three require least-privilege provisioning and periodic access review. The meaningful divergence is authentication strength: PCI DSS v4.0.1 mandates MFA for **all non-console** access into the CDE, including from inside the corporate network, a change from v3.2.1, where MFA covered remote access and administrators' non-console access. The v4.0.1 rule (8.4.2) covers all non-console access, with an exception for accounts that use only phishing-resistant authentication. SOC 2 and ISO 27001 leave MFA scope to the entity's own risk assessment. A control built to PCI's bar satisfies the other two. The reverse is not guaranteed.
 
 ### Privileged Access
 **SOC 2:** CC6.3
@@ -154,7 +154,7 @@ This is where PCI's model structurally differs rather than just adding detail. I
 
 **PCI DSS v4.0.1:** Req. 12.6
 
-Strong overlap on the base requirement (documented, recurring training program). PCI is explicit about annual cadence and role-specific content (e.g., additional training for personnel with access to the CDE); ISO and SOC 2 expect "regular" training without pinning the interval, which in practice most programs set to annual anyway to satisfy the strictest of the three.
+Strong overlap on the base requirement (documented, recurring training program). PCI is explicit about annual cadence and role-specific content (e.g., additional training for personnel with access to the CDE). ISO and SOC 2 expect "regular" training without pinning the interval, which in practice most programs set to annual anyway to satisfy the strictest of the three.
 
 ---
 

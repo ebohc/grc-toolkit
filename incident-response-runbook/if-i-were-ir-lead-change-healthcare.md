@@ -95,4 +95,4 @@ Three calls I'd actually defend if someone challenged them:
 
 This one's a companion to my NIST 800-61 breakdown of the same incident, also in this repo: [incident-response-playbook-change-healthcare.md](./incident-response-playbook-change-healthcare.md). Full template, RACI matrix, and control mapping are in this same folder: [github.com/ebohc/grc-toolkit/tree/main/incident-response-runbook](https://github.com/ebohc/grc-toolkit/tree/main/incident-response-runbook).
 
-**Sources:** Congressional testimony of Andrew Witty (Senate Finance Committee, May 1, 2024); HHS Office for Civil Rights; reporting from Reuters, WIRED, and TechCrunch; legal analysis from Nixon Peabody LLP; American Hospital Association briefings.
+**Sources:** Congressional testimony of Andrew Witty (Senate Finance Committee, May 1, 2024). HHS Office for Civil Rights. Reporting from Reuters, WIRED, and TechCrunch. Legal analysis from Nixon Peabody LLP. American Hospital Association briefings.

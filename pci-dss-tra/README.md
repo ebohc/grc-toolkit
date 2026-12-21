@@ -75,15 +75,15 @@ A simple 3×3 qualitative matrix, chosen deliberately over a more elaborate mode
 
 | Score | Rating | Definition |
 |---|---|---|
-| 1 | Low | Requires a specific, uncommon set of conditions; no history of occurrence in similar environments |
-| 2 | Medium | Plausible under normal operating conditions; occasional industry precedent |
-| 3 | High | Likely without compensating controls; known active threat pattern or prior internal occurrence |
+| 1 | Low | Requires a specific, uncommon set of conditions. No history of occurrence in similar environments |
+| 2 | Medium | Plausible under normal operating conditions. Occasional industry precedent |
+| 3 | High | Likely without compensating controls. Known active threat pattern or prior internal occurrence |
 
 **Impact**
 
 | Score | Rating | Definition |
 |---|---|---|
-| 1 | Low | Contained to a single non-critical system; no cardholder data exposure |
+| 1 | Low | Contained to a single non-critical system. No cardholder data exposure |
 | 2 | Medium | Potential exposure of limited cardholder data or degradation of a compensating control |
 | 3 | High | Direct cardholder data exposure, CDE-wide impact, or breach of a compensating control boundary |
 
@@ -121,12 +121,12 @@ A simple 3×3 qualitative matrix, chosen deliberately over a more elaborate mode
 |---|---|
 | **Requirement** | 5.3.2.1: Frequency of periodic malware scans (in lieu of active/real-time scanning) |
 | **(a) Assets** | Legacy back-office file servers where real-time anti-malware degrades application performance |
-| **(b) Threat/Vulnerability** | Malware persistence between scheduled scans; dwell time before detection |
+| **(b) Threat/Vulnerability** | Malware persistence between scheduled scans. Dwell time before detection |
 | **(c) Prior incidents** | One low-severity detection 8 months prior, commodity malware, contained, no CDE impact |
 | **(d) Likelihood & Impact** | Likelihood: **2 (Medium)**. Prior detection shows the vector is live, though contained. Impact: **2 (Medium)**. System is CDE-adjacent, not CDE-storing |
 | **Risk Rating** | 4 (Moderate) |
 | **(e) Determined Frequency** | Full scan **weekly**, with real-time scanning re-evaluated annually as hardware refresh may remove the original performance constraint |
-| **Rationale** | Weekly scanning bounds maximum dwell time to a level consistent with the moderate risk rating; the annual re-evaluation prevents the exception from becoming permanent by default |
+| **Rationale** | Weekly scanning bounds maximum dwell time to a level consistent with the moderate risk rating. The annual re-evaluation prevents the exception from becoming permanent by default |
 | **(f) Sign-off** | Reviewed and approved by [Risk Owner], [Date] |
 
 ---
@@ -137,7 +137,7 @@ A simple 3×3 qualitative matrix, chosen deliberately over a more elaborate mode
 |---|---|
 | **Requirement** | 7.2.5.1: Frequency of reviewing access by application and system accounts. User account reviews are out of scope here because Req. 7.2.4 fixes them at once every six months |
 | **(a) Assets** | Application and system accounts with access to systems storing, processing, or transmitting cardholder data |
-| **(b) Threat/Vulnerability** | Privileges that outlive the integration they were granted for; orphaned accounts after an application is retired; excess standing access enabling lateral movement after a compromise |
+| **(b) Threat/Vulnerability** | Privileges that outlive the integration they were granted for. Orphaned accounts after an application is retired. Excess standing access enabling lateral movement after a compromise |
 | **(c) Prior incidents** | Internal audit (prior cycle) identified 3 service accounts tied to retired integrations, removed within SLA |
 | **(d) Likelihood & Impact** | Likelihood: **2 (Medium)**. Integrations change several times a year and the last audit found drift. Impact: **3 (High)**. Excess CDE access is a direct escalation path |
 | **Risk Rating** | 6 (High) |
@@ -153,12 +153,12 @@ A simple 3×3 qualitative matrix, chosen deliberately over a more elaborate mode
 |---|---|
 | **Requirement** | 8.6.3: Frequency of changing passwords/passphrases for application and system accounts (PCI DSS sets no default interval, so the TRA sets it) |
 | **(a) Assets** | Service accounts used for application-to-database and application-to-application authentication within the CDE |
-| **(b) Threat/Vulnerability** | Credential compromise via exposure in logs, code repositories, or configuration files; extended validity window increases exposure time if leaked |
-| **(c) Prior incidents** | None recorded; accounts are managed through a secrets vault with access logging |
+| **(b) Threat/Vulnerability** | Credential compromise via exposure in logs, code repositories, or configuration files. Extended validity window increases exposure time if leaked |
+| **(c) Prior incidents** | None recorded. Accounts are managed through a secrets vault with access logging |
 | **(d) Likelihood & Impact** | Likelihood: **1 (Low)**. Vaulted, logged, no human interactive use, rotation independent of memorization. Impact: **3 (High)**. Compromise of a service account is a direct CDE access path |
 | **Risk Rating** | 3 (Moderate) |
 | **(e) Determined Frequency** | **180 days**, contingent on continued vault enforcement, access logging, and absence of any credential-exposure event |
-| **Rationale** | The 180-day interval is justified because compensating controls (vaulting, logging, no human memorization) lower likelihood; the TRA ties the interval to those controls remaining in place, so it is invalidated automatically if the vault is ever bypassed |
+| **Rationale** | The 180-day interval is justified because compensating controls (vaulting, logging, no human memorization) lower likelihood. The TRA ties the interval to those controls remaining in place, so it is invalidated automatically if the vault is ever bypassed |
 | **(f) Sign-off** | Reviewed and approved by [Risk Owner], [Date] |
 
 ---
@@ -186,7 +186,7 @@ A simple 3×3 qualitative matrix, chosen deliberately over a more elaborate mode
 | **Requirement** | 11.3.1.1: Approach for addressing vulnerabilities not ranked as high-risk or critical per the entity's risk ranking |
 | **(a) Assets** | All CDE and CDE-connected systems subject to internal vulnerability scanning |
 | **(b) Threat/Vulnerability** | Accumulation of unpatched medium/low findings that, chained together, could enable an attack path even without a single critical vulnerability |
-| **(c) Prior incidents** | None; medium/low findings have historically closed within informal timelines averaging ~45 days |
+| **(c) Prior incidents** | None. Medium/low findings have historically closed within informal timelines averaging ~45 days |
 | **(d) Likelihood & Impact** | Likelihood: **2 (Medium)**. Chaining risk is real but requires multiple conditions. Impact: **2 (Medium)**. No single finding provides direct CDE compromise |
 | **Risk Rating** | 4 (Moderate) |
 | **(e) Determined Frequency** | Medium findings remediated within **30 days**, low findings within **90 days**, both tracked against a formal SLA rather than the prior informal average |
@@ -202,11 +202,11 @@ A simple 3×3 qualitative matrix, chosen deliberately over a more elaborate mode
 | **Requirement** | 11.6.1: Frequency of running the change-and-tamper-detection mechanism on payment pages (default: at least weekly, so a TRA is needed only for a different interval) |
 | **(a) Assets** | Customer-facing checkout and payment pages served to cardholders |
 | **(b) Threat/Vulnerability** | E-skimming (e.g., Magecart-style) script injection going undetected between review cycles |
-| **(c) Prior incidents** | None recorded; industry threat pattern for e-skimming is active and well-documented |
+| **(c) Prior incidents** | None recorded. Industry threat pattern for e-skimming is active and well-documented |
 | **(d) Likelihood & Impact** | Likelihood: **3 (High)**. E-skimming is an active, industry-wide attack pattern against payment pages specifically. Impact: **3 (High)**. Direct, large-scale cardholder data exposure at the point of capture |
 | **Risk Rating** | 9 (High) |
 | **(e) Determined Frequency** | Automated, continuous monitoring with alerting, supplemented by a **weekly** manual verification review |
-| **Rationale** | The high risk rating on both axes rules out any extended manual-only interval; this is the one TRA in the set where the conclusion is that flexibility should be used minimally, not maximally. The TRA still documents the reasoning even though the outcome is "stay tight" |
+| **Rationale** | The high risk rating on both axes rules out any extended manual-only interval. This is the one TRA in the set where the conclusion is that flexibility should be used minimally, not maximally. The TRA still documents the reasoning even though the outcome is "stay tight" |
 | **(f) Sign-off** | Reviewed and approved by [Risk Owner], [Date] |
 
 ---
@@ -222,7 +222,7 @@ A simple 3×3 qualitative matrix, chosen deliberately over a more elaborate mode
 | **(d) Likelihood & Impact** | Likelihood: **2 (Medium)**. Team composition and tooling change often enough to erode readiness within a year. Impact: **3 (High)**. A delayed or disorganized response directly extends breach dwell time and scope |
 | **Risk Rating** | 6 (High) |
 | **(e) Determined Frequency** | Formal training **annually**, with a **tabletop exercise every 6 months** and immediate ad hoc refresh triggered by any IR team membership change |
-| **Rationale** | The annual/semi-annual split addresses both formal knowledge currency and practical readiness; the membership-change trigger directly closes the exact gap the prior tabletop exercise surfaced |
+| **Rationale** | The annual/semi-annual split addresses both formal knowledge currency and practical readiness. The membership-change trigger directly closes the exact gap the prior tabletop exercise surfaced |
 | **(f) Sign-off** | Reviewed and approved by [Risk Owner], [Date] |
 
 ---

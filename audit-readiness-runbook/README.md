@@ -71,7 +71,7 @@ A realistic first-cycle timeline from Phase 0 kickoff to audit report in hand ru
 **Objective:** Establish who owns this program, what's actually in scope, and what "done" means before any control work begins.
 
 **Key activities:**
-- Identify the executive sponsor and the program owner (may be the same person; document it either way)
+- Identify the executive sponsor and the program owner (they can be the same person, but document it either way)
 - Define system/environment scope: which products, which infrastructure, which data flows are actually in the audit boundary
 - Set the target framework(s) and target audit window
 - Establish a standing reporting cadence to leadership before it's needed, not after the first delay
@@ -102,7 +102,7 @@ A realistic first-cycle timeline from Phase 0 kickoff to audit report in hand ru
 **Objective:** Establish the honest current-state baseline against the control matrix from Phase 1: what exists, what's partial, what doesn't exist at all.
 
 **Key activities:**
-- Interview each control owner; don't rely solely on policy documents, since a written policy with no operating evidence behind it is a gap, not a pass
+- Interview each control owner. Don't rely solely on policy documents, since a written policy with no operating evidence behind it is a gap, not a pass
 - Rate each control: Implemented / Partially Implemented / Not Implemented
 - For every gap, capture the remediation effort estimate, not just the gap itself. This feeds directly into Phase 3 sequencing
 
@@ -149,7 +149,7 @@ A realistic first-cycle timeline from Phase 0 kickoff to audit report in hand ru
 **Key activities:**
 - Run a mock audit against the full control matrix, using someone who wasn't involved in building the controls if at all possible. Fresh eyes catch what builders have stopped seeing
 - Pull evidence for a sample of controls exactly as the external auditor will, and score it pass/fail against what an auditor would actually accept
-- Remediate anything that fails the mock audit before the real one starts. This is the last cheap point to fix a gap; every phase after this gets progressively more expensive to fix in
+- Remediate anything that fails the mock audit before the real one starts. This is the last cheap point to fix a gap. Every phase after this gets progressively more expensive to fix in
 
 **Deliverable:** A readiness scorecard and a final remediation list, closed out before Phase 6 begins.
 
@@ -200,7 +200,7 @@ Teams that treat audit prep as a sprint that starts a few weeks before the audit
 | Role | Responsibility |
 |---|---|
 | **Executive Sponsor** | Removes organizational blockers, approves resourcing, receives the standing reporting cadence from Phase 0 |
-| **Program Owner** | Owns the runbook end to end; single point of contact for the auditor in Phase 6; accountable for the Phase 7 operating calendar |
+| **Program Owner** | Owns the runbook end to end. Single point of contact for the auditor in Phase 6. Accountable for the Phase 7 operating calendar |
 | **Control Owners** | Accountable for their assigned controls' implementation and evidence, but route all audit communication through the Program Owner |
 | **Internal Reviewer (Phase 5)** | Ideally independent of the build work, brought in specifically to avoid the blind spots builders develop toward their own controls |
 
@@ -208,7 +208,7 @@ Teams that treat audit prep as a sprint that starts a few weeks before the audit
 
 ## 7. Maintenance
 
-Re-validate this runbook's phase sequencing at least once per audit cycle. Frameworks change (PCI DSS version updates, ISO Annex A revisions), and what counted as sufficient evidence on the last cycle may not on the next. The phases themselves are durable; the specific controls and evidence standards inside each one are not.
+Re-validate this runbook's phase sequencing at least once per audit cycle. Frameworks change (PCI DSS version updates, ISO Annex A revisions), and what counted as sufficient evidence on the last cycle may not on the next. The phases themselves are durable. The specific controls and evidence standards inside each one are not.
 
 ---
 

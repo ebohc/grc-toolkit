@@ -41,7 +41,7 @@ These three get confused constantly, and mixing them up is one of the most commo
 |---|---|---|---|
 | **When you use it** | Standard path, no constraint | You **cannot** meet the requirement as written due to a genuine technical or business constraint | You **choose** to meet the requirement differently, by design, not by constraint |
 | **What you're meeting** | The requirement as printed | The requirement as printed, via an alternative control that provides equivalent protection | The requirement's stated **Customized Approach Objective**, not the printed requirement text |
-| **Testing procedure** | PCI's printed testing procedure | PCI's printed testing procedure, applied to the alternative control | A testing procedure you and your QSA design together; PCI's printed procedure does not apply |
+| **Testing procedure** | PCI's printed testing procedure | PCI's printed testing procedure, applied to the alternative control | A testing procedure you and your QSA design together. PCI's printed procedure does not apply |
 | **Documentation** | Standard ROC entries | Appendix B worksheet | Controls Matrix (Appendix E1) and Targeted Risk Analysis (Appendix E2), reported in ROC Appendix E |
 | **Can combine with the other?** | N/A | Not usable within a Customized Approach implementation, Appendix D makes this explicit | Not usable with compensating controls for the same requirement |
 
@@ -71,7 +71,7 @@ Every requirement met through the Customized Approach needs all of the following
 |---|---|---|
 | **Controls Matrix** | What the control is, how it operates, who owns and runs it, and how it meets the requirement's stated Customized Approach Objective | Appendix E1 |
 | **Targeted Risk Analysis** | Analysis demonstrating the customized control is sufficiently robust to provide protection at least equivalent to the Defined Requirement it replaces | Req. 12.3.2, Appendix E2 |
-| **Testing Procedure** | Co-designed with the QSA; validates the control actually meets the objective, since the standard's printed procedure no longer applies | Appendix D |
+| **Testing Procedure** | Co-designed with the QSA. Validates the control actually meets the objective, since the standard's printed procedure no longer applies | Appendix D |
 | **Executive Review Record** | Sign-off confirming the risk analysis was reviewed and approved at an appropriate level of the organization | Appendix D |
 | **ROC Appendix E Entry** | The assessor's documentation of each instance where a customized control was used, including testing performed and results | ROC Template, Appendix E |
 

@@ -19,12 +19,12 @@ rejects claims automatically.
 
 | Threat | Applies to this service | Design-time mitigation planned |
 |---|---|---|
-| **Spoofing** | An attacker impersonates a legitimate employee to look up or approve claims that aren't theirs | Require authenticated sessions on every route; no anonymous access to `/expense/<id>` or `/approve` |
-| **Tampering** | Expense ID or approval rule input is manipulated to reach unintended data or logic | Parameterized queries only; approval rules evaluated through a fixed, non-executable comparison, not dynamic code evaluation |
+| **Spoofing** | An attacker impersonates a legitimate employee to look up or approve claims that aren't theirs | Require authenticated sessions on every route. No anonymous access to `/expense/<id>` or `/approve` |
+| **Tampering** | Expense ID or approval rule input is manipulated to reach unintended data or logic | Parameterized queries only. Approval rules evaluated through a fixed, non-executable comparison, not dynamic code evaluation |
 | **Repudiation** | An employee or approver denies having submitted or approved a claim | Every approval action logged with actor identity and timestamp, immutable audit trail |
-| **Information Disclosure** | Expense records, framework version, or credentials leak through error messages, headers, or overly broad query results | Generic error responses to clients; security headers set on every response; no secrets in source or environment files committed to version control |
-| **Denial of Service** | A flood of lookups or malformed input degrades or crashes the service | Rate limiting at the gateway; input validation before any lookup reaches the database layer |
-| **Elevation of Privilege** | A standard employee reaches approval authority they shouldn't have, or arbitrary code executes through the approval logic | Approval logic must be a fixed rule set, never dynamically evaluated code; role checks enforced server-side on every approval request |
+| **Information Disclosure** | Expense records, framework version, or credentials leak through error messages, headers, or overly broad query results | Generic error responses to clients. Security headers set on every response. No secrets in source or environment files committed to version control |
+| **Denial of Service** | A flood of lookups or malformed input degrades or crashes the service | Rate limiting at the gateway. Input validation before any lookup reaches the database layer |
+| **Elevation of Privilege** | A standard employee reaches approval authority they shouldn't have, or arbitrary code executes through the approval logic | Approval logic must be a fixed rule set, never dynamically evaluated code. Role checks enforced server-side on every approval request |
 
 ## What the demo intentionally violates
 
@@ -38,7 +38,7 @@ would have something real to catch:
   string-concatenated SQL, both direct violations of the Tampering and
   Elevation of Privilege mitigations above.
 - **Information Disclosure**: hardcoded API key and database password
-  committed to source; no security headers set; the server header
+  committed to source. No security headers set. The server header
   discloses framework and Python version.
 - **Denial of Service**: pinned dependency versions with known DoS CVEs
   (Flask, Werkzeug) left unpatched.

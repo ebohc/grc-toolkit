@@ -75,4 +75,4 @@ Use it to study how a real incident maps to the framework, or just steal the str
 
 Template and full workbook, plus the companion piece walking through how I'd have run the response hour by hour, are in this same folder: [github.com/ebohc/grc-toolkit/tree/main/incident-response-runbook](https://github.com/ebohc/grc-toolkit/tree/main/incident-response-runbook). More of my GRC work at [github.com/ebohc/grc-toolkit](https://github.com/ebohc/grc-toolkit).
 
-**Sources:** Congressional testimony of Andrew Witty (Senate Finance Committee, May 1, 2024); HHS Office for Civil Rights; reporting from Reuters, WIRED, and TechCrunch; legal analysis from Nixon Peabody LLP; American Hospital Association briefings.
+**Sources:** Congressional testimony of Andrew Witty (Senate Finance Committee, May 1, 2024). HHS Office for Civil Rights. Reporting from Reuters, WIRED, and TechCrunch. Legal analysis from Nixon Peabody LLP. American Hospital Association briefings.
