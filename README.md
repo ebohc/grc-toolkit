@@ -55,7 +55,7 @@ Company examples use a fictional business called Meridian Retail Co. unless the 
 
 **Regulatory references**
 - [EU Regulatory Template](./eu-regulatory-compliance-template): DORA, NIS2, EU AI Act, and CSRD
-- [CPCSC Template](./cpcsc-compliance-template): Canada's defence supplier certification, compared with US CMMC
+- [CPCSC Readiness Workbook](./cpcsc-compliance-template): all 97 ITSP.10.171 requirements, Level 1 attestation check, evidence register, POA&M and dashboard
 - [Security Frameworks Master Template](./security-frameworks-master-template): nine frameworks side by side
 
 ## How I work
