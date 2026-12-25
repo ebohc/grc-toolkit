@@ -1,0 +1,2 @@
+# Count the written guides, which are most of this repo, in the language bar
+*.md linguist-detectable=true
