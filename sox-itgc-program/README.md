@@ -4,7 +4,7 @@
 
 How to scope, run, and fix SOX IT general controls so that year-one gaps close before the auditor tests them: system scoping, a control matrix, segregation of duties, a gap tracker, and the annual timeline.
 
-**[Download the workbook (.xlsx)](./SOX_ITGC_Program.xlsx)**
+**[Download the workbook (.xlsx)](./SOX_ITGC_Program.xlsx)** | **[One-page summary (PDF)](https://eboh.ca/case-studies/sox-itgc.pdf)**
 
 The company (Meridian Retail Co.) and its gaps are fictional.
 

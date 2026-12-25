@@ -4,7 +4,7 @@
 
 A board gives security about ten minutes a quarter. This report is built to use that time on decisions.
 
-**[Download the workbook (.xlsx)](./Executive_Risk_Report.xlsx)**
+**[Download the workbook (.xlsx)](./Executive_Risk_Report.xlsx)** | **[One-page summary (PDF)](https://eboh.ca/case-studies/executive-risk-reporting.pdf)**
 
 The company (Meridian Retail Co.), the figures, and the costs are fictional.
 
