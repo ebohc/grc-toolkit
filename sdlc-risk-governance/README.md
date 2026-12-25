@@ -65,6 +65,6 @@ secrets) anywhere outside this demo.
 
 ---
 
-*Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit), alongside a PCI DSS v4.0.1 Targeted Risk Analysis template, a SOC 2 / ISO 27001 / PCI DSS control crosswalk, a zero-to-audit-ready program runbook, a PCI DSS Customized Approach playbook, a vulnerability scan coverage reference, and an incident response runbook.*
+*Part of the [GRC Toolkit](https://github.com/ebohc/grc-toolkit), alongside a PCI DSS v4.0.1 Targeted Risk Analysis template, a SOC 2 / ISO 27001 / PCI DSS control crosswalk, a zero-to-audit-ready program runbook, a PCI DSS Customized Approach playbook, a vulnerability management program, and an incident response runbook.*
 
 Victor Eboh, Team Lead, Security Analyst (GRC) | [GitHub](https://github.com/ebohc)
