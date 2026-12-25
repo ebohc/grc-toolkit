@@ -40,11 +40,11 @@ Each one had to pass three tests. Someone can act on it this quarter. Its limit 
 | Critical vulnerabilities past their deadline | [Vulnerability Management Program](../vulnerability-management-program) |
 | High-risk vendors with an overdue review | [Vendor Risk Framework](../vendor-risk-assessment-framework) |
 | Privileged accounts with MFA | [AWS Continuous Compliance](../aws-continuous-compliance) |
-| Leaver access removed within 24 hours | [SOC 2 Audit Prep](../soc2-audit-prep) |
-| Controls with current evidence | [SOC 2 Audit Prep](../soc2-audit-prep) |
+| Leaver access removed within 24 hours | [Identity and Access Governance](../identity-access-governance) |
+| Controls with current evidence | [Control Testing Method](../control-testing-method) |
 | Overdue audit findings | [Audit Readiness Runbook](../audit-readiness-runbook) |
 | Tier-1 restore tests passed | [Incident Response Runbook](../incident-response-runbook) |
-| Policy exceptions past their end date | [Policy Library](../security-policies-main) |
+| Policy exceptions past their end date | The policy exception register |
 
 ## What I leave out, and why
 

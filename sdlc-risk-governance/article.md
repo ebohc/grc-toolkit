@@ -87,7 +87,7 @@ backlog. Software composition analysis at the Build stage, run on every
 build rather than periodically, closes exactly that gap. This maps to
 NIST SSDF PW.4 and PS.3, and it's the same reasoning behind the
 vulnerability remediation timing covered in this repo's
-[vulnerability scan coverage reference](../vulnerability-scan-coverage):
+[vulnerability management program](../vulnerability-management-program):
 a known CVE sitting in a pinned dependency is a finding a scanner will
 always catch, the only question is whether anyone's actually running
 the scan on a cadence that matters.

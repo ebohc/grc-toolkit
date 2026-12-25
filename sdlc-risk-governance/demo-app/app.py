@@ -16,7 +16,7 @@ DB_PATH = "expenses.db"
 app.config["DEBUG"] = True  # Finding: debug mode enabled in prod-shaped code
 
 # Hardcoded secrets (intentional finding, see secret_scan.py)
-STRIPE_API_KEY = "sk_live_51Hc8x9K2eZvKYlo2C9gA1b2c3d4e5f6g7h8i9j0"
+STRIPE_API_KEY = "sk_live_FAKExDEMOxKEYxNOTxREALx000000"  # fake value in the live-key format, for the scanner to catch
 DB_PASSWORD = "Summer2024!"
 
 

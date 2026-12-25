@@ -154,7 +154,7 @@ checkov -d .                         # security scan
 ## Related
 
 - [Continuous Compliance with GuardDuty and Config](../aws-continuous-compliance): turning findings into compliance evidence
-- [IAM Access Analyzer](../iam-access-analyzer): finding access that should not exist
+- [Identity and Access Governance](../identity-access-governance): leaver, mover and admin access controls
 - [Incident Response Runbook](../incident-response-runbook): what the people do after the function acts
 
 ---

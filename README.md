@@ -32,12 +32,9 @@ Company examples use a fictional business called Meridian Retail Co. unless the 
 - [Security Due Diligence for Acquisitions](./acquisition-security-due-diligence): pre-signing questions, a target risk score, and a day 1 to 100 plan
 
 **Audit and assurance**
-- [SOC 2 Audit Prep](./soc2-audit-prep): evidence tracker, control testing log, and readiness dashboard
-- [AWS SOC 2 Evidence Collection](./aws-soc2-evidence-collection): CloudTrail and Config evidence mapped to SOC 2 criteria
 - [PCI DSS Targeted Risk Analysis](./pci-dss-tra): all nine frequency-based TRAs worked through
 - [PCI DSS Customized Approach Playbook](./pci-customized-approach): when to use it and how to get a QSA to accept it
 - [SOC 2, ISO 27001, and PCI DSS Crosswalk](./crosswalk): where one control covers three frameworks, and where it does not
-- [Policy Library and Mapping](./security-policies-main): 28 policies based on CIS and MS-ISAC templates, mapped to six frameworks
 
 **Risk, privacy, and third parties**
 - [Vendor Risk Framework](./vendor-risk-assessment-framework): weighted scoring and review cycles set by risk
@@ -52,20 +49,15 @@ Company examples use a fictional business called Meridian Retail Co. unless the 
 
 **Resilience and response**
 - [Incident Response Runbook](./incident-response-runbook): the Change Healthcare breach worked through hour by hour
-- [Incident Response Plan Templates](./incident-response-plan-main): severity matrix, responsibility chart, and a tabletop exercise
 
 **Cloud and engineering**
 - [AWS Baseline and Automatic Threat Response](./aws-baseline-auto-response): Security Hub CSPM benchmarks, CloudTrail, and a GuardDuty-triggered function that isolates instances and disables stolen keys
 - [AWS Continuous Compliance](./aws-continuous-compliance): Config and GuardDuty routed to one channel, with Terraform
-- [IAM Access Analyzer](./iam-access-analyzer): finding unintended outside access, with a live case study
 - [SDLC Risk Governance](./sdlc-risk-governance): security gates at each stage, with runnable scan scripts
 - [Vulnerability Management Program](./vulnerability-management-program): register, deadlines by severity, and a remediation decision tree
-- [Scan Coverage Reference](./vulnerability-scan-coverage): what each scan type can and cannot see
 
-**Regulatory references**
-- [EU Regulatory Template](./eu-regulatory-compliance-template): DORA, NIS2, EU AI Act, and CSRD
+**Defence**
 - [CPCSC Readiness Workbook](./cpcsc-compliance-template): all 97 ITSP.10.171 requirements, Level 1 attestation check, evidence register, POA&M and dashboard
-- [Security Frameworks Master Template](./security-frameworks-master-template): nine frameworks side by side
 
 ## How I work
 
