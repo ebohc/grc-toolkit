@@ -4,6 +4,8 @@ How I build, run, and report on a security compliance program. Each folder answe
 
 Company examples use a fictional business called Meridian Retail Co. unless the page says otherwise. No client or employer data appears in this repository.
 
+**Try it live:** [GRC Workbench](https://eboh.ca/grc-workbench/) runs ISO 27001, NIST CSF 2.0 and CPCSC Level 1 for a made-up manufacturer, in your browser. Change an answer and watch the board summary update. Nothing to install, no login.
+
 ## Start here
 
 | Project | Question it answers |
@@ -83,6 +85,6 @@ My own work here is under the [MIT License](./LICENSE). The policy templates kee
 
 ---
 
-Victor Eboh, Team Lead, Security Analyst (GRC) | CISM, CRISC, CySA+, ISO 27001 Lead Implementer
+Victor Eboh, GRC Manager | CISM, CRISC, CySA+, ISO 27001 Lead Implementer
 
-[GitHub](https://github.com/ebohc) | victor@eboh.ca
+[eboh.ca](https://eboh.ca) | [GitHub](https://github.com/ebohc) | victor@eboh.ca
